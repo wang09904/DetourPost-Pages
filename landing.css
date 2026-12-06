@@ -1,0 +1,972 @@
+/* Detour Post — Landing Page Stylesheet
+ * Derived from Detour Post iOS PostalDesignSystem.swift:
+ * Warm parchment ground, deep ink typography, postal sea teal & wax-seal burgundy accents.
+ * Policy pages and legal.html continue using style.css untouched.
+ */
+
+:root {
+  --warm-paper: #FAF5EB;
+  --card-surface: #FCFAF2;
+  --outgoing-paper: #F4EBDB;
+  --deep-ink: #1F2E30;
+  --ink-muted: #4C5B5D;
+  --ink-subtle: #697677;
+  --postal-sea: #146363;
+  --postal-sea-dark: #0E4949;
+  --burgundy: #94262E;
+  --postal-amber: #8F6329;
+  --mist: #C9DBD4;
+  --line: #C4BAA6;
+  --line-soft: rgba(196, 186, 166, 0.52);
+
+  --font-serif: ui-serif, "New York", "Iowan Old Style", Georgia, "Palatino Linotype", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --max-width: 1080px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  background-color: var(--warm-paper);
+}
+
+body {
+  margin: 0;
+  color: var(--deep-ink);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.65;
+  background-color: var(--warm-paper);
+  background-image:
+    radial-gradient(ellipse 90% 60% at 80% 0%, rgba(201, 219, 212, 0.24), transparent 65%),
+    radial-gradient(ellipse 70% 50% at 10% 100%, rgba(244, 235, 219, 0.65), transparent 70%);
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Subtle paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.page-shell {
+  position: relative;
+  z-index: 1;
+}
+
+a {
+  color: var(--postal-sea);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+a:hover {
+  color: var(--postal-sea-dark);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--postal-sea);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--deep-ink);
+  color: var(--warm-paper);
+  padding: 10px 16px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===========================
+   Top Header & Legal Nav
+   =========================== */
+
+.site-nav {
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(250, 245, 235, 0.9);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.site-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 68px;
+  padding: 10px 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--deep-ink);
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  border: 1px solid rgba(31, 46, 48, 0.16);
+  box-shadow: 0 2px 6px rgba(31, 46, 48, 0.1);
+  display: block;
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 16px;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.nav-links > a {
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 6px 2px;
+  font-weight: 500;
+}
+
+.nav-links > a:hover {
+  color: var(--postal-sea);
+}
+
+.nav-links > a.nav-legal-all {
+  color: var(--postal-sea);
+  font-weight: 600;
+}
+
+/* 12-Language Legal Popover (Pure HTML <details>, zero JS required) */
+.lang-menu {
+  position: relative;
+}
+
+.lang-menu summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--postal-sea);
+  background: var(--card-surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 11px;
+  user-select: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu summary:hover {
+  border-color: var(--postal-sea);
+  background: #FFFFFF;
+}
+
+.lang-menu[open] summary {
+  background: var(--postal-sea);
+  color: var(--warm-paper);
+  border-color: var(--postal-sea);
+}
+
+.lang-chevron {
+  width: 12px;
+  height: 12px;
+  transition: transform 0.16s ease;
+}
+
+.lang-menu[open] .lang-chevron {
+  transform: rotate(180deg);
+}
+
+.lang-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: min(560px, calc(100vw - 32px));
+  background: var(--card-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 14px 36px rgba(31, 46, 48, 0.14);
+  padding: 16px;
+  z-index: 50;
+}
+
+.lang-panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.lang-panel-title {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--deep-ink);
+}
+
+.lang-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 14px;
+}
+
+.lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 6px;
+  border-radius: 7px;
+  font-size: 0.8rem;
+}
+
+.lang-row:hover {
+  background: var(--outgoing-paper);
+}
+
+.lang-label {
+  color: var(--deep-ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lang-doc-links {
+  display: inline-flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lang-doc-links a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lang-doc-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   Hero Section
+   =========================== */
+
+.hero {
+  padding: 46px 0 36px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--postal-sea);
+  margin: 0 0 14px;
+}
+
+.hero-kicker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--burgundy);
+  display: inline-block;
+}
+
+.hero-title {
+  margin: 0 0 20px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 3.8vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.02em;
+  color: var(--deep-ink);
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 50ch;
+  margin-bottom: 26px;
+}
+
+.hero-copy p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.66;
+  color: var(--ink-muted);
+}
+
+.hero-copy p:first-child {
+  color: var(--deep-ink);
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Non-interactive App Store badge matching WaxSealButtonStyle (no href / no fake link) */
+.coming-soon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  min-height: 46px;
+  background: var(--burgundy);
+  color: var(--warm-paper);
+  border: 1.5px solid rgba(31, 46, 48, 0.85);
+  border-radius: 14px;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  box-shadow: 0 3px 0 rgba(31, 46, 48, 0.14);
+  cursor: default;
+  user-select: none;
+}
+
+.coming-soon-badge svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.hero-meta-note {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--ink-subtle);
+}
+
+/* ===========================
+   Right Column: Postal Desk Composition + Screenshot Slot
+   =========================== */
+
+.postal-stage {
+  position: relative;
+  background: var(--outgoing-paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow:
+    inset 0 0 0 6px var(--card-surface),
+    inset 0 0 0 7px rgba(196, 186, 166, 0.45),
+    0 18px 40px rgba(31, 46, 48, 0.08);
+  overflow: hidden;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.route-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+.stage-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.courier-gliding {
+  width: 182px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(31, 46, 48, 0.14));
+  transform: translateY(-2px);
+}
+
+.stamp-cluster {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  padding-top: 2px;
+  padding-right: 4px;
+}
+
+.stamp-art {
+  width: 74px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 6px 10px rgba(31, 46, 48, 0.15));
+  transition: transform 0.2s ease;
+}
+
+.stamp-art.stamp-back {
+  transform: rotate(-7deg) translate(12px, 6px);
+  opacity: 0.94;
+}
+
+.stamp-art.stamp-front {
+  transform: rotate(5deg);
+  position: relative;
+  z-index: 2;
+}
+
+.stamp-cluster:hover .stamp-front {
+  transform: rotate(7deg) translateY(-3px);
+}
+
+.stage-middle {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 16px;
+  align-items: end;
+}
+
+.envelope-showcase {
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.envelope-art {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  display: block;
+  transform: rotate(-3deg);
+  filter: drop-shadow(0 12px 18px rgba(31, 46, 48, 0.16));
+}
+
+.wax-seal-art {
+  position: absolute;
+  left: 49%;
+  top: 50%;
+  width: 44px;
+  height: 45px;
+  transform: translate(-50%, -50%) rotate(-3deg);
+  filter: drop-shadow(0 3px 6px rgba(31, 46, 48, 0.25));
+}
+
+.postmark-art {
+  position: absolute;
+  right: 2px;
+  top: -18px;
+  width: 96px;
+  height: auto;
+  opacity: 0.55;
+  transform: rotate(9deg);
+  pointer-events: none;
+}
+
+/* Designed Screenshot Placeholder Frame (explicitly marked to replace with final App Store screenshots) */
+.screenshot-slot {
+  background: var(--card-surface);
+  border: 1.5px dashed rgba(20, 99, 99, 0.45);
+  border-radius: 18px;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 224px;
+  box-shadow: 0 6px 18px rgba(31, 46, 48, 0.06);
+}
+
+.slot-notch {
+  width: 46px;
+  height: 5px;
+  border-radius: 99px;
+  background: rgba(31, 46, 48, 0.14);
+  margin: 0 auto 4px;
+}
+
+.slot-paper-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px 4px;
+}
+
+.slot-line {
+  height: 7px;
+  border-radius: 4px;
+  background: rgba(196, 186, 166, 0.36);
+}
+
+.slot-line.short {
+  width: 62%;
+}
+
+.slot-line.medium {
+  width: 84%;
+}
+
+.slot-label-wrap {
+  border-top: 1px solid var(--line-soft);
+  padding-top: 10px;
+  text-align: center;
+}
+
+.slot-tag {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--postal-sea);
+  background: rgba(20, 99, 99, 0.09);
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 7px;
+}
+
+.slot-note {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--ink-subtle);
+}
+
+/* ===========================
+   Pricing Ledger Band
+   =========================== */
+
+.pricing-band {
+  padding: 8px 0 36px;
+}
+
+.pricing-card {
+  background: var(--card-surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--burgundy);
+  border-radius: var(--radius-md);
+  padding: 22px 26px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(31, 46, 48, 0.045);
+}
+
+.section-eyebrow {
+  margin: 0 0 6px;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--postal-amber);
+}
+
+.pricing-text {
+  margin: 0;
+  font-size: 1.03rem;
+  line-height: 1.68;
+  color: var(--deep-ink);
+  max-width: 72ch;
+}
+
+.courier-standing {
+  width: 74px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 4px 8px rgba(31, 46, 48, 0.12));
+}
+
+/* ===========================
+   FAQ Section (6 Verbatim Q&As)
+   =========================== */
+
+.faq-section {
+  padding: 12px 0 48px;
+}
+
+.section-heading {
+  margin: 0 0 22px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--deep-ink);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.faq-item h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--deep-ink);
+}
+
+.faq-item p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.62;
+  color: var(--ink-muted);
+}
+
+/* ===========================
+   Footer & 12-Language Legal Index
+   =========================== */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--outgoing-paper);
+  padding: 36px 0 44px;
+  font-family: var(--font-sans);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.footer-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--deep-ink);
+}
+
+.footer-contact {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.footer-primary-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.footer-primary-links a {
+  text-decoration: none;
+}
+
+.footer-primary-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-legal-all-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 13px;
+  background: var(--card-surface);
+  border: 1px solid var(--postal-sea);
+  border-radius: 9px;
+  color: var(--postal-sea);
+}
+
+.footer-legal-all-btn:hover {
+  background: var(--postal-sea);
+  color: var(--warm-paper);
+  text-decoration: none !important;
+}
+
+.footer-locales {
+  padding-top: 22px;
+}
+
+.footer-locales-title {
+  margin: 0 0 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-subtle);
+}
+
+.footer-locale-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px 16px;
+}
+
+.footer-locale-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 0;
+}
+
+.footer-locale-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--deep-ink);
+}
+
+.footer-locale-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  font-size: 0.77rem;
+  color: var(--ink-subtle);
+}
+
+.footer-locale-links a {
+  text-decoration: none;
+}
+
+.footer-locale-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-soft);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  font-size: 0.8rem;
+  color: var(--ink-subtle);
+}
+
+/* ===========================
+   Subtle Entrance Motion
+   =========================== */
+
+@keyframes paperSettle {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy-col {
+    animation: paperSettle 0.45s ease-out both;
+  }
+  .postal-stage {
+    animation: paperSettle 0.55s ease-out 0.08s both;
+  }
+}
+
+/* ===========================
+   Responsive Breakpoints
+   =========================== */
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 32px 0 28px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .postal-stage {
+    min-height: 360px;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-locale-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .site-nav {
+    position: static;
+  }
+
+  .site-nav-inner {
+    flex-wrap: wrap;
+    row-gap: 8px;
+    padding: 10px 0;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 6px 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line-soft);
+    font-size: 0.82rem;
+  }
+
+  .lang-menu summary {
+    font-size: 0.78rem;
+    padding: 4px 10px;
+  }
+
+  .lang-panel {
+    left: 0;
+    right: auto;
+    width: calc(100vw - 36px);
+  }
+
+  .lang-panel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .postal-stage {
+    padding: 18px;
+  }
+
+  .courier-gliding {
+    width: 142px;
+  }
+
+  .stamp-art {
+    width: 58px;
+  }
+
+  .stage-middle {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .envelope-showcase {
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+  }
+
+  .envelope-art {
+    max-width: 220px;
+  }
+
+  .postmark-art {
+    right: 16px;
+    top: -6px;
+    width: 78px;
+  }
+
+  .screenshot-slot {
+    min-height: 176px;
+  }
+
+  .pricing-card {
+    grid-template-columns: 1fr;
+    padding: 18px 20px;
+  }
+
+  .courier-standing {
+    display: none;
+  }
+
+  .footer-locale-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
