@@ -1,6 +1,6 @@
 # Termos de Serviço do Detour Post
 
-**Rascunho para revisão interna · atualizado em 6 de outubro de 2026 · não publicado nem vigente · revisões jurídica e linguística em andamento.**
+**Vigente a partir de 6 de dezembro de 2026. Última atualização: 6 de dezembro de 2026.**
 
 ****
 

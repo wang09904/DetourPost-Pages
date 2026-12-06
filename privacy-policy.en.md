@@ -1,6 +1,6 @@
 # Detour Post Privacy Policy
 
-**Local review draft · updated 6 October 2026 · Not published or in effect · Legal and language review pending.**
+**Effective 6 December 2026. Last updated 6 December 2026.**
 
 ---
 
@@ -20,7 +20,7 @@ Our fundamental principle is straightforward: **Your letters are private between
 |---|---|---|
 | Account and Login Identity | The account identifier, sign-in provider identifier, and verified email returned by Apple or Google | Required to create and authenticate your account |
 | Login Credentials | Session authentication tokens; the service stores a hash of each token | Required for secure access |
-| Birth month and year, and selected region | The App uses the birth month and year you enter during registration to check age eligibility on your device; eligibility rules also depend on your selected region | Required for registration. The App keeps your birth month and year in account-specific data on your device so you can view and edit them in your profile. They are not sent to or stored on our servers; the service retains the applicable policy version and sign-in region |
+| Birth month and year, and selected region | The App uses the birth month and year you enter during registration to check on your device that you are at least 17 years old; your selected region is used to confirm service availability | Required for registration. The App keeps your birth month and year in account-specific data on your device so you can view and edit them in your profile. They are not sent to or stored on our servers; the service retains the applicable policy version and sign-in region |
 | Display Name | The name shown to people you correspond with | Required to complete registration; you can later change it in your profile |
 | City | The city you select for sending letters, including the saved place details used by the app | Required to complete registration and send letters |
 | Connection Info | Relationship status, invitation codes, and claim secrets | Required to exchange letters |
@@ -61,7 +61,7 @@ Our fundamental principle is straightforward: **Your letters are private between
 | Diagnostics and service stability | Operational logs |
 | Handling user rights and inquiries | Information provided by you |
 
-The legal basis for each processing purpose depends on the law that applies to you and the facts of that processing. This draft does not yet assign a basis to each purpose; that review must be completed before publication. We will not rely on a basis that does not apply under the relevant law.
+The legal basis for each processing purpose depends on the law that applies to you and the facts of that processing. We will not rely on a basis that does not apply under the relevant law.
 
 ## 4. End-to-End Encryption
 
@@ -130,12 +130,12 @@ The iOS App does not include third-party SDKs for tracking, advertising, or usag
 | Information | Retention Period |
 |---|---|
 | Birth month and year | Kept in account-specific app data on your device; you can view and edit them in your profile. They are not sent to or stored on our servers |
-| Account and login identity | Account deletion disables the account, revokes its sessions, and removes profile and notification data. The deleted-account record and sign-in provider identity remain in the current service design; a fixed deletion deadline for those records has not been defined. |
+| Account and login identity | Account deletion immediately disables the account, revokes its sessions, and removes profile and notification data. Deleted-account sign-in provider identifiers, contacts, block lists, and necessary links for completed letters are automatically purged 90 days after deletion (where an in-transit delivery or legal obligation remains, only the minimum necessary record is retained until that obligation concludes). |
 | Letter Ciphertext | A complete recipient-device save acknowledgement starts server-side ciphertext cleanup. If no complete save occurs, the letter becomes unavailable 90 days after it becomes available to the recipient (for a scheduled letter, from its scheduled delivery time) and enters the server-side ciphertext cleanup process. A deleted sender account is not restored when this period expires. |
-| Purchase and fulfillment records | Retained to administer purchases, refunds, and delivery obligations. The applicable retention period has not yet been specified in the current product rules. |
+| Purchase and fulfillment records | Retained for as long as necessary to administer purchases, refunds, and delivery obligations, and to comply with applicable legal and accounting requirements, after which they are deleted or de-identified. |
 | Push Tokens | In-app notification preferences control which alerts are sent. Turning off iOS notification permission controls display on that device. Account deletion removes its device-token record; tokens reported invalid by APNs are deactivated |
 | Safety Reports | Report descriptions, screenshots, additional details or appeals, and identifiable case records are deleted 90 days after final closure. A valid appeal that reopens a case restarts this period from the new final closure. Screenshots not attached to a submitted report are deleted after one day. An active account restriction retains only the minimum decision needed for enforcement, review and appeal. After the original case is deleted, you can still appeal by emailing support with the restriction ID, and the operator can release the restriction from the restricted-account list. |
-| Service Logs | May be created for security, reliability, and troubleshooting. They may include technical request or error details. A fixed retention period is not specified in the current product rules. |
+| Service Logs | May be created for security, reliability, and troubleshooting, and may include technical request or error details. Retained only for the period reasonably necessary for diagnostics, security, and service operations, and periodically purged. |
 
 ## 9. Your Privacy Rights
 
@@ -150,13 +150,13 @@ Depending on where you live, applicable law may give you rights to access, corre
 | Account Deletion | Open "Me" → "Delete Account" → "Delete account" |
 | Questions and requests | Contact detourpost@aivolo.studio |
 
-**What Happens on Account Deletion:** The account is disabled, its sessions are revoked, and profile and notification data are removed. Letters that have not yet departed are terminated; departed letters continue under their existing delivery plan. Deleting your App account does not cancel an Apple-billed membership; manage or cancel it in your Apple account subscription settings. The current service design retains a deleted-account record and sign-in provider identity; see the retention table above.
+**What Happens on Account Deletion:** The account is disabled, its sessions are revoked, and profile and notification data are removed. Letters that have not yet departed are terminated; departed letters continue under their existing delivery plan. Deleting your App account does not cancel an Apple-billed membership; manage or cancel it in your Apple account subscription settings. Deleted-account sign-in identifiers and related records are retained for 90 days after deletion and then automatically purged; see the retention table above.
 
 To submit a privacy request, email detourpost@aivolo.studio. Response timing depends on the nature of the request and applicable law; no general response time is promised here.
 
 ## 10. Minors
 
-The App is intended for users who meet the minimum age that applies to them, which is at least 17 and may vary in some jurisdictions. If you believe someone may have registered below the applicable minimum age, contact detourpost@aivolo.studio. If Yong Wang becomes aware of the concern, he will make reasonable efforts to review it and take steps required by applicable law. No fixed review or response time is promised.
+The App is intended for users who are at least 17 years old. If you believe someone may have registered under the age of 17, contact detourpost@aivolo.studio. If Yong Wang becomes aware of the concern, he will make reasonable efforts to review it and take steps required by applicable law. No fixed review or response time is promised.
 
 ## 11. Security Measures
 
@@ -181,5 +181,3 @@ We may update this Privacy Policy. The current text and update date will appear 
 - **Email:** detourpost@aivolo.studio
 
 For questions or complaints, you may email Yong Wang at detourpost@aivolo.studio. Response times are not guaranteed. You may also lodge a complaint with a supervisory authority that has jurisdiction over your matter.
-
-A final retention schedule for deleted-account records and provider identities, purchase and fulfillment records, safety reports, and service logs has not been established. This draft is not ready for publication until the retention rules and the legal basis for each processing purpose are reviewed and finalized.

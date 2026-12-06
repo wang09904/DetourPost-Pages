@@ -1,6 +1,6 @@
 # Detour Post Terms of Service
 
-**Local review draft · updated 6 October 2026 · Not published or in effect · Legal and language review pending.**
+**Effective 6 December 2026. Last updated 6 December 2026.**
 
 ---
 

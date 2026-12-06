@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Detour Post
 
-**Interner Prüfentwurf · aktualisiert am 6. Oktober 2026 · nicht veröffentlicht und nicht wirksam · rechtliche und sprachliche Prüfung läuft.**
+**Gültig ab dem 6. Dezember 2026. Zuletzt aktualisiert am 6. Dezember 2026.**
 
 ---
 
@@ -20,7 +20,7 @@ Unser Grundprinzip ist einfach: **Ihre Briefe sind zwischen Ihnen und Ihrem Empf
 |---|---|---|
 | Konto und Anmeldeidentität | Konto-ID, Kennung des Anmeldedienstes und bestätigte E-Mail-Adresse von Apple oder Google | Für die Erstellung und Authentifizierung des Kontos erforderlich |
 | Anmeldedaten | Sitzungstoken; der Dienst speichert einen Hashwert jedes Tokens | Für sicheren Zugriff erforderlich |
-| Monat und Jahr der Geburt sowie ausgewählte Region | Die App prüft die Altersberechtigung auf Ihrem Gerät anhand des von Ihnen eingegebenen Geburtsmonats und -jahrs sowie der ausgewählten Region | Für die Registrierung erforderlich. Monat und Jahr bleiben in den kontobezogenen App-Daten auf Ihrem Gerät und können im Profil eingesehen und geändert werden; sie werden nicht an unsere Server gesendet oder dort gespeichert. Der Dienst speichert die angewandte Regelversion und die Anmelderegion |
+| Monat und Jahr der Geburt sowie ausgewählte Region | Die App prüft auf Ihrem Gerät anhand Ihres Geburtsmonats und -jahrs, ob Sie mindestens 17 Jahre alt sind; die ausgewählte Region dient der Prüfung der Dienstverfügbarkeit | Für die Registrierung erforderlich. Monat und Jahr bleiben in den kontobezogenen App-Daten auf Ihrem Gerät und können im Profil eingesehen und geändert werden; sie werden nicht an unsere Server gesendet oder dort gespeichert. Der Dienst speichert die angewandte Regelversion und die Anmelderegion |
 | Anzeigename | Name, den Personen sehen, mit denen Sie Briefe austauschen | Für die Registrierung erforderlich; später im Profil änderbar |
 | Stadt | Die zum Versenden gewählte Stadt einschließlich der von der App gespeicherten Ortsangaben | Für die Registrierung und das Versenden erforderlich |
 | Verbindungsinformationen | Beziehungsstatus, Einladungscodes und Brief-Abholcodes | Zum Austausch von Briefen erforderlich |
@@ -63,7 +63,7 @@ Unser Grundprinzip ist einfach: **Ihre Briefe sind zwischen Ihnen und Ihrem Empf
 | Fehlerbehebung und Stabilität | Betriebsprotokolle |
 | Anfragen zu Rechten und Beschwerden | Informationen, die Sie uns übermitteln |
 
-Die Rechtsgrundlage für jede Verarbeitung hängt vom anwendbaren Recht und den Umständen der jeweiligen Verarbeitung ab. In diesem Entwurf ist noch keine Rechtsgrundlage jedem Zweck zugeordnet. Diese Prüfung muss vor der Veröffentlichung abgeschlossen werden; wir stützen uns nicht auf eine Rechtsgrundlage, die nach dem einschlägigen Recht nicht anwendbar ist.
+Die Rechtsgrundlage für jede Verarbeitung hängt vom anwendbaren Recht und den Umständen der jeweiligen Verarbeitung ab. Wir stützen uns nicht auf eine Rechtsgrundlage, die nach dem einschlägigen Recht nicht anwendbar ist.
 
 ## 4. Ende-zu-Ende-Verschlüsselung
 
@@ -130,14 +130,12 @@ Die iOS-App enthält keine Tracking-, Werbe- oder Analyse-SDKs von Drittanbieter
 | Information | Speicherdauer |
 |---|---|
 | Geburtsmonat und -jahr | In kontobezogenen App-Daten auf Ihrem Gerät gespeichert und im Profil einsehbar und änderbar; nicht an unsere Server übermittelt oder dort gespeichert |
-| Konto und Anmeldeidentität | Bei Kontolöschung werden das Konto deaktiviert, Sitzungen widerrufen sowie Profil- und Benachrichtigungsdaten entfernt. Der aktuelle Dienstentwurf behält den Datensatz des gelöschten Kontos und die Anmeldeanbieter-ID; eine feste Löschfrist ist noch nicht festgelegt. |
+| Konto und Anmeldeidentität | Bei Kontolöschung werden das Konto sofort deaktiviert, Sitzungen widerrufen sowie Profil- und Benachrichtigungsdaten entfernt. Anmeldeanbieter-IDs, Kontakte, Sperrlisten und notwendige Verknüpfungen abgeschlossener Briefe werden 90 Tage nach der Kontolöschung automatisch bereinigt (bestehen noch laufende Zustellungen oder gesetzliche Pflichten, bleibt nur der erforderliche Mindestdatensatz bis zu deren Abschluss erhalten). |
 | Verschlüsselte Briefinhalte | Nach vollständiger Speicherbestätigung durch das Gerät des Empfängers beginnt die serverseitige Bereinigung der verschlüsselten Briefinhalte. Ohne diese Bestätigung wird der Brief 90 Tage nach dem Zeitpunkt, zu dem er für den Empfänger verfügbar wird, unzugänglich und zur Bereinigung vorgemerkt. Bei terminierten Briefen beginnt diese Frist mit der festgelegten Zustellzeit. Auch nach Ablauf dieser Frist wird ein gelöschtes Absenderkonto nicht wiederhergestellt. |
-| Kauf- und Erfüllungsdaten | Zur Abwicklung von Käufen, Rückerstattungen und bereits begonnenen Zustellungen. Eine feste Aufbewahrungsfrist ist noch nicht festgelegt. |
+| Kauf- und Erfüllungsdaten | Werden so lange aufbewahrt, wie es zur Abwicklung von Käufen, Rückerstattungen und Zustellungen sowie zur Erfüllung geltender gesetzlicher und buchhalterischer Pflichten erforderlich ist, und anschließend gelöscht oder anonymisiert. |
 | Push-Token | In-App-Benachrichtigungseinstellungen steuern, welche Hinweise gesendet werden; die iOS-Berechtigung steuert ihre Anzeige auf dem Gerät. Bei Kontolöschung wird der Geräte-Token entfernt; von APNs als ungültig gemeldete Token werden deaktiviert. |
 | Sicherheitsmeldungen | Beschreibungen, Screenshots, Ergänzungen oder Einsprüche und identifizierbare Falldaten werden 90 Tage nach dem endgültigen Abschluss gelöscht. Wird ein Fall aufgrund eines berechtigten Einspruchs wieder geöffnet, beginnt die Frist mit dem erneuten endgültigen Abschluss. Nicht eingereichte Screenshots werden nach einem Tag gelöscht. Bei aktiven Kontoeinschränkungen bleibt nur die für Durchsetzung, Prüfung und Einspruch erforderliche Mindestentscheidung erhalten. Nach Löschung des ursprünglichen Falls ist ein Einspruch per Support-E-Mail mit der Einschränkungs-ID weiterhin möglich; der Betreiber kann die Einschränkung in der Kontoliste aufheben. |
-| Betriebsprotokolle | Können für Sicherheit, Zuverlässigkeit und Fehlerbehebung erstellt werden und technische Anfragen oder Fehlerdetails enthalten. Eine feste Frist ist noch nicht festgelegt. |
-
-Die Aufbewahrungsfristen oder Löschkriterien für gelöschte Konten und Anbieter-IDs, Kauf- und Erfüllungsdaten, Sicherheitsmeldungen sowie Betriebsprotokolle sind noch nicht abschließend festgelegt. Diese Regeln und die Rechtsgrundlage je Verarbeitungszweck müssen vor Veröffentlichung geklärt werden.
+| Betriebsprotokolle | Können für Sicherheit, Zuverlässigkeit und Fehlerbehebung erstellt werden und technische Anfragen oder Fehlerdetails enthalten. Sie werden nur so lange aufbewahrt, wie es für Diagnose, Sicherheit und Betrieb vernünftigerweise erforderlich ist, und regelmäßig bereinigt. |
 
 ## 9. Ihre Datenschutzrechte
 
@@ -152,15 +150,15 @@ Je nach Ihrem Wohnort kann Ihnen das anwendbare Recht Rechte auf Auskunft, Beric
 | Kontolöschung | „Ich“ → „Konto löschen“ → „Konto löschen“ |
 | Fragen & Anfragen | Kontaktieren Sie detourpost@aivolo.studio |
 
-**Bei einer Kontolöschung:** Das Konto wird deaktiviert, seine Sitzungen werden widerrufen und Profil- sowie Benachrichtigungsdaten werden entfernt. Noch nicht gestartete Sendungen enden; bereits gestartete Briefe werden nach dem bestehenden Plan weiter zugestellt. Die Löschung des App-Kontos beendet keine über Apple abgerechnete Mitgliedschaft; verwalten oder kündigen Sie diese in den Abonnementeinstellungen Ihres Apple-Accounts. Der aktuelle Dienst behält einen Datensatz des gelöschten Kontos und die Anmeldeanbieter-ID; siehe Abschnitt 8.
+**Bei einer Kontolöschung:** Das Konto wird deaktiviert, seine Sitzungen werden widerrufen und Profil- sowie Benachrichtigungsdaten werden entfernt. Noch nicht gestartete Sendungen enden; bereits gestartete Briefe werden nach dem bestehenden Plan weiter zugestellt. Die Löschung des App-Kontos beendet keine über Apple abgerechnete Mitgliedschaft; verwalten oder kündigen Sie diese in den Abonnementeinstellungen Ihres Apple-Accounts. Anmeldekennungen und zugehörige Aufzeichnungen gelöschter Konten werden 90 Tage nach der Kontolöschung automatisch bereinigt; siehe Abschnitt 8.
 
 Wir bearbeiten Anfragen nach Maßgabe des anwendbaren Rechts. Die Bearbeitungsdauer hängt von Art und Umfang der Anfrage ab; eine allgemeine Frist sagen wir nicht zu.
 
 ## 10. Minderjährige
 
-Die App richtet sich an Personen, die mindestens 17 Jahre alt sind; in manchen Regionen kann ein anderes Mindestalter gelten. Bei der Registrierung prüft die App auf Ihrem Gerät anhand Ihres Geburtsmonats und -jahrs sowie der ausgewählten Region, ob Sie die dort geltenden Altersvoraussetzungen erfüllen. Der Geburtsmonat und das Geburtsjahr bleiben in den App-Daten auf Ihrem Gerät und werden nicht an unsere Server gesendet oder dort gespeichert.
+Die App richtet sich an Personen, die mindestens 17 Jahre alt sind. Bei der Registrierung prüft die App auf Ihrem Gerät anhand Ihres Geburtsmonats und -jahrs, ob Sie mindestens 17 Jahre alt sind. Der Geburtsmonat und das Geburtsjahr bleiben in den App-Daten auf Ihrem Gerät und werden nicht an unsere Server gesendet oder dort gespeichert.
 
-Wenn Sie vermuten, dass jemand das geltende Mindestalter nicht erreicht, schreiben Sie an detourpost@aivolo.studio. Wenn Yong Wang davon Kenntnis erhält, wird er sich in angemessenem Umfang bemühen, den Hinweis zu prüfen und die nach anwendbarem Recht erforderlichen Schritte zu ergreifen. Eine feste Prüf- oder Antwortfrist wird nicht zugesagt. Erziehungsberechtigte können sich ebenfalls an diese Adresse wenden.
+Wenn Sie vermuten, dass sich jemand unter 17 Jahren registriert haben könnte, schreiben Sie an detourpost@aivolo.studio. Wenn Yong Wang davon Kenntnis erhält, wird er sich in angemessenem Umfang bemühen, den Hinweis zu prüfen und die nach anwendbarem Recht erforderlichen Schritte zu ergreifen. Eine feste Prüf- oder Antwortfrist wird nicht zugesagt. Erziehungsberechtigte können sich ebenfalls an diese Adresse wenden.
 
 ## 11. Sicherheitsmaßnahmen
 

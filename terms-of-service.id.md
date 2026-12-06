@@ -1,6 +1,6 @@
 # Ketentuan Layanan Detour Post
 
-**Draf untuk peninjauan internal · diperbarui 6 Oktober 2026 · belum dipublikasikan dan belum berlaku · peninjauan hukum dan bahasa masih berlangsung.**
+**Berlaku mulai 6 Desember 2026. Terakhir diperbarui: 6 Desember 2026.**
 
 ****
 

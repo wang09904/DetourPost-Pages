@@ -1,6 +1,6 @@
 # Política de Privacidade do Detour Post
 
-**Rascunho para revisão interna · atualizado em 6 de outubro de 2026 · não publicado nem vigente · revisões jurídica e linguística em andamento.**
+**Vigente a partir de 6 de dezembro de 2026. Última atualização: 6 de dezembro de 2026.**
 
 ---
 
@@ -20,7 +20,7 @@ Nosso princípio fundamental é simples: **Suas cartas são privadas entre você
 |---|---|---|
 | Conta e identidade de login | Identificador da conta, identificador do provedor de login e e-mail verificado fornecidos pela Apple ou pelo Google | Necessários para criar e autenticar a conta |
 | Credenciais de login | Tokens de autenticação da sessão; o serviço armazena um hash de cada token | Necessárias para acesso seguro |
-| Mês e ano de nascimento e região selecionada | O app verifica no seu dispositivo o requisito de idade com base no mês e ano informados e na região escolhida | Necessários para o cadastro. O mês e o ano de nascimento ficam nos dados do app associados à sua conta no dispositivo, onde podem ser consultados e alterados; o mês e o ano de nascimento não são enviados nem armazenados em nossos servidores. O serviço mantém separadamente a versão da regra aplicada e a região de login |
+| Mês e ano de nascimento e região selecionada | O app verifica no seu dispositivo, com base no mês e ano informados, se você tem pelo menos 17 anos; a região escolhida é usada para confirmar a disponibilidade do serviço | Necessários para o cadastro. O mês e o ano de nascimento ficam nos dados do app associados à sua conta no dispositivo, onde podem ser consultados e alterados; o mês e o ano de nascimento não são enviados nem armazenados em nossos servidores. O serviço mantém separadamente a versão da regra aplicada e a região de login |
 | Nome de exibição | Nome visível para as pessoas com quem você troca cartas | Obrigatório para concluir o cadastro; pode ser alterado depois no perfil |
 | Cidade | Cidade escolhida para enviar cartas, incluindo os dados do local salvos pelo app | Obrigatória para concluir o cadastro e enviar cartas |
 | Informações de conexão | Status de relacionamento, códigos de convite e códigos secretos para receber cartas | Necessário para troca de cartas |
@@ -63,7 +63,7 @@ Nosso princípio fundamental é simples: **Suas cartas são privadas entre você
 | Diagnóstico e estabilidade do serviço | Registros operacionais |
 | Solicitações de direitos e reclamações | Informações que você nos fornece |
 
-A base legal de cada tratamento depende da legislação aplicável e das circunstâncias de cada operação. Este rascunho ainda não atribui uma base legal a cada finalidade. Essa análise deve ser concluída antes da publicação; não utilizaremos uma base que não seja aplicável conforme a legislação pertinente.
+A base legal de cada tratamento depende da legislação aplicável e das circunstâncias de cada operação. Não utilizaremos uma base que não seja aplicável conforme a legislação pertinente.
 
 ## 4. Criptografia ponta a ponta
 
@@ -130,14 +130,12 @@ O aplicativo iOS não contém SDKs de rastreamento, publicidade ou análise de t
 | Informação | Prazo de retenção |
 |---|---|
 | Mês e ano de nascimento | O mês e o ano de nascimento ficam nos dados do app associados à conta no seu dispositivo, onde podem ser consultados e alterados; o mês e o ano de nascimento não são enviados nem armazenados em nossos servidores |
-| Conta e identidade de login | A exclusão da conta a desativa, revoga as sessões e remove dados do perfil e das notificações. O desenho atual do serviço mantém o registro da conta excluída e o ID do provedor de login; ainda não foi definido um prazo fixo para exclusão. |
+| Conta e identidade de login | A exclusão da conta a desativa imediatamente, revoga as sessões e remove dados do perfil e das notificações. Identificadores do provedor de login, contatos, listas de bloqueio e vínculos necessários de cartas concluídas são excluídos automaticamente 90 dias após a exclusão da conta (havendo entrega em andamento ou obrigação legal, mantém-se apenas o registro mínimo necessário até o encerramento dessa obrigação). |
 | Conteúdo criptografado das cartas | A limpeza da cópia criptografada no servidor começa após a confirmação de que o dispositivo do destinatário salvou a carta completa. Sem essa confirmação, a carta fica indisponível 90 dias depois que a carta ficar disponível para o destinatário (para cartas programadas, a partir do horário marcado) e entra no processo de limpeza. O término desse prazo não restaura a conta excluída do remetente. |
-| Registros de compras e cumprimento | Mantidos para administrar compras, reembolsos e entregas já iniciadas. Ainda não há um prazo fixo definido. |
+| Registros de compras e cumprimento | Mantidos pelo tempo necessário para administrar compras, reembolsos e entregas, bem como para cumprir obrigações legais e contábeis aplicáveis, sendo posteriormente excluídos ou desidentificados. |
 | Tokens push | As preferências no app determinam quais avisos são enviados; a permissão de notificações do iOS controla sua exibição no dispositivo. A exclusão da conta remove o token do dispositivo; tokens que o APNs informar como inválidos são desativados. |
 | Denúncias de segurança | A descrição, as capturas, informações adicionais ou recursos e os registros identificáveis do caso são excluídos 90 dias após o encerramento definitivo. Se um recurso válido reabrir o caso, o prazo recomeça no novo encerramento definitivo. Capturas não anexadas a uma denúncia enviada são excluídas após um dia. Uma restrição ativa mantém apenas a decisão mínima necessária para aplicação, revisão e recurso. Após a exclusão do caso original, você ainda pode recorrer por e-mail ao suporte com o identificador da restrição; o operador pode removê-la pela lista de contas restritas. |
-| Registros do serviço | Podem ser criados para segurança, confiabilidade e diagnóstico e incluir detalhes técnicos de solicitações ou erros. Ainda não há um prazo fixo definido. |
-
-Os prazos de retenção ou critérios de exclusão de registros de contas excluídas e IDs de provedores, compras e cumprimento, denúncias de segurança e registros do serviço ainda não foram definidos. Essas regras e a base legal de cada finalidade precisam ser avaliadas antes da publicação.
+| Registros do serviço | Podem ser criados para segurança, confiabilidade e diagnóstico e incluir detalhes técnicos de solicitações ou erros. São mantidos apenas pelo período razoavelmente necessário para diagnóstico, segurança e operação do serviço, com limpeza periódica. |
 
 ## 9. Seus direitos de privacidade
 
@@ -152,15 +150,15 @@ Dependendo de onde você mora, a legislação aplicável pode lhe dar direitos d
 | Exclusão de conta | Abra “Eu” → “Excluir Conta” → “Excluir conta” |
 | Perguntas e dúvidas | Contate detourpost@aivolo.studio |
 
-**Ao excluir a conta:** A conta é desativada, as sessões são revogadas e os dados de perfil e notificações são removidos. Cartas que ainda não partiram são encerradas; as que já partiram seguem o plano de entrega existente. Excluir a conta no app não cancela uma assinatura cobrada pela Apple; gerencie ou cancele-a nos ajustes de assinaturas da sua conta Apple. O serviço mantém atualmente um registro da conta excluída e a identidade do provedor de login; veja a Seção 8.
+**Ao excluir a conta:** A conta é desativada, as sessões são revogadas e os dados de perfil e notificações são removidos. Cartas que ainda não partiram são encerradas; as que já partiram seguem o plano de entrega existente. Excluir a conta no app não cancela uma assinatura cobrada pela Apple; gerencie ou cancele-a nos ajustes de assinaturas da sua conta Apple. Identificadores de login e registros associados à conta excluída são mantidos por 90 dias após a exclusão e depois removidos automaticamente; veja a Seção 8.
 
 Trataremos as solicitações de acordo com a legislação aplicável. O prazo dependerá da natureza da solicitação; não prometemos um prazo geral.
 
 ## 10. Menores
 
-O app é destinado a pessoas que atendam à idade mínima aplicável, que é de pelo menos 17 anos e pode variar em algumas regiões. No cadastro, o app verifica no seu dispositivo, com base no mês e ano de nascimento informados e na região escolhida, se você atende ao requisito de idade aplicável. O mês e o ano ficam nos dados do app no seu dispositivo e não são enviados nem armazenados em nossos servidores.
+O app é destinado a pessoas com pelo menos 17 anos. No cadastro, o app verifica no seu dispositivo, com base no mês e ano de nascimento informados, se você tem pelo menos 17 anos. O mês e o ano ficam nos dados do app no seu dispositivo e não são enviados nem armazenados em nossos servidores.
 
-Se você acredita que alguém talvez não tenha a idade mínima aplicável, escreva para detourpost@aivolo.studio. Se Yong Wang tomar conhecimento do caso, fará esforços razoáveis para analisá-lo e tomar as medidas exigidas pela legislação aplicável. Não há prazo fixo de análise ou resposta prometido. Responsáveis legais também podem escrever para esse endereço.
+Se você acredita que alguém com menos de 17 anos pode ter se cadastrado, escreva para detourpost@aivolo.studio. Se Yong Wang tomar conhecimento do caso, fará esforços razoáveis para analisá-lo e tomar as medidas exigidas pela legislação aplicável. Não há prazo fixo de análise ou resposta prometido. Responsáveis legais também podem escrever para esse endereço.
 
 ## 11. Medidas de segurança
 

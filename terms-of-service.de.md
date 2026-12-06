@@ -1,6 +1,6 @@
 # Nutzungsbedingungen für Detour Post
 
-**Interner Prüfentwurf · aktualisiert am 6. Oktober 2026 · nicht veröffentlicht und nicht wirksam · rechtliche und sprachliche Prüfung läuft.**
+**Gültig ab dem 6. Dezember 2026. Zuletzt aktualisiert am 6. Dezember 2026.**
 
 ****
 

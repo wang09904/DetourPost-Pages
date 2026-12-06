@@ -1,6 +1,6 @@
 # Conditions d’utilisation de Detour Post
 
-**Brouillon de révision interne · mis à jour le 6 octobre 2026 · non publié et sans effet · examens juridique et linguistique en cours.**
+**Entrée en vigueur le 6 décembre 2026. Dernière mise à jour le 6 décembre 2026.**
 
 ****
 

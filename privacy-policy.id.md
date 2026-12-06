@@ -1,6 +1,6 @@
 # Kebijakan Privasi Detour Post
 
-**Draf untuk peninjauan internal · diperbarui 6 Oktober 2026 · belum dipublikasikan dan belum berlaku · peninjauan hukum dan bahasa masih berlangsung.**
+**Berlaku mulai 6 Desember 2026. Terakhir diperbarui: 6 Desember 2026.**
 
 ---
 
@@ -20,7 +20,7 @@ Prinsip dasar kami sangat jelas: **Surat Anda bersifat pribadi antara Anda dan p
 |---|---|---|
 | Akun dan identitas masuk | ID akun, ID dari penyedia masuk, dan email terverifikasi yang diberikan Apple atau Google | Diperlukan untuk membuat dan mengautentikasi akun |
 | Kredensial masuk | Token sesi; layanan menyimpan hash dari setiap token | Diperlukan untuk akses yang aman |
-| Bulan dan tahun lahir serta wilayah yang dipilih | Aplikasi memeriksa kelayakan usia pada perangkat berdasarkan bulan dan tahun yang Anda masukkan serta wilayah pilihan | Diperlukan untuk pendaftaran. Keduanya disimpan dalam data aplikasi terkait akun di perangkat Anda dan dapat dilihat serta diubah di profil; tidak dikirim ke atau disimpan di server kami. Layanan menyimpan versi aturan yang diterapkan dan wilayah saat masuk |
+| Bulan dan tahun lahir serta wilayah yang dipilih | Aplikasi memeriksa pada perangkat Anda, berdasarkan bulan dan tahun lahir yang dimasukkan, apakah Anda berusia sekurang-kurangnya 17 tahun; wilayah pilihan digunakan untuk memastikan ketersediaan layanan | Diperlukan untuk pendaftaran. Keduanya disimpan dalam data aplikasi terkait akun di perangkat Anda dan dapat dilihat serta diubah di profil; tidak dikirim ke atau disimpan di server kami. Layanan menyimpan versi aturan yang diterapkan dan wilayah saat masuk |
 | Nama tampilan | Nama yang terlihat oleh orang yang bertukar surat dengan Anda | Diperlukan untuk menyelesaikan pendaftaran; dapat diubah kemudian di profil |
 | Kota | Kota yang dipilih untuk mengirim surat, termasuk rincian tempat yang disimpan aplikasi | Diperlukan untuk pendaftaran dan pengiriman surat |
 | Info Koneksi | Status hubungan, kode undangan, dan kode rahasia pengambilan surat | Diperlukan untuk bertukar surat |
@@ -63,7 +63,7 @@ Prinsip dasar kami sangat jelas: **Surat Anda bersifat pribadi antara Anda dan p
 | Diagnosis dan kestabilan layanan | Log operasional |
 | Permintaan hak dan keluhan | Informasi yang Anda berikan kepada kami |
 
-Dasar hukum untuk setiap pemrosesan bergantung pada hukum yang berlaku dan keadaan pemrosesan tersebut. Draf ini belum menetapkan dasar hukum untuk setiap tujuan. Peninjauan harus diselesaikan sebelum kebijakan diterbitkan; kami tidak akan menggunakan dasar yang tidak berlaku menurut hukum terkait.
+Dasar hukum untuk setiap pemrosesan bergantung pada hukum yang berlaku dan keadaan pemrosesan tersebut. Kami tidak akan menggunakan dasar yang tidak berlaku menurut hukum terkait.
 
 ## 4. Enkripsi Ujung-ke-Ujung
 
@@ -130,14 +130,12 @@ Aplikasi iOS tidak berisi SDK pelacakan, periklanan, atau analitik pihak ketiga.
 | Informasi | Masa penyimpanan |
 |---|---|
 | Bulan dan tahun lahir | Disimpan dalam data aplikasi pada perangkat Anda dan terkait dengan akun; dapat dilihat serta diubah di profil. Data ini tidak dikirim ke atau disimpan di server kami. |
-| Akun dan identitas masuk | Penghapusan akun menonaktifkan akun, mencabut sesi, serta menghapus data profil dan notifikasi. Rancangan layanan saat ini tetap menyimpan catatan akun yang dihapus dan ID penyedia masuk; batas waktu penghapusan tetap belum ditetapkan. |
+| Akun dan identitas masuk | Penghapusan akun segera menonaktifkan akun, mencabut sesi, serta menghapus data profil dan notifikasi. ID penyedia masuk, daftar kontak, daftar blokir, dan tautan yang diperlukan untuk surat yang telah selesai dihapus secara otomatis 90 hari setelah penghapusan akun (jika masih ada pengiriman dalam perjalanan atau kewajiban hukum, hanya catatan minimum yang diperlukan yang disimpan hingga kewajiban tersebut berakhir). |
 | Isi surat terenkripsi | Pembersihan ciphertext di server dimulai setelah perangkat penerima mengonfirmasi bahwa seluruh surat telah disimpan. Jika tidak ada konfirmasi, surat menjadi tidak tersedia 90 hari sejak surat tersedia bagi penerima (untuk surat terjadwal, dihitung dari waktu penyampaian yang dijadwalkan), lalu masuk proses pembersihan. Berakhirnya jangka waktu tersebut tidak memulihkan akun pengirim yang telah dihapus. |
-| Catatan pembelian dan pemenuhan | Disimpan untuk mengelola pembelian, pengembalian dana, dan pengiriman yang telah dimulai. Masa penyimpanan tetap belum ditentukan. |
+| Catatan pembelian dan pemenuhan | Disimpan selama diperlukan untuk mengelola pembelian, pengembalian dana, dan pengiriman, serta untuk mematuhi kewajiban hukum dan akuntansi yang berlaku, lalu dihapus atau dianonimkan. |
 | Token push | Preferensi notifikasi dalam aplikasi menentukan notifikasi yang dikirim; izin iOS mengatur tampilannya di perangkat. Penghapusan akun menghapus token perangkat akun tersebut; token yang dinyatakan tidak valid oleh APNs dinonaktifkan. |
 | Laporan keselamatan | Uraian, tangkapan layar, keterangan tambahan atau banding, dan catatan kasus yang dapat mengidentifikasi seseorang dihapus 90 hari setelah penutupan akhir. Jika banding yang sah membuka kembali kasus, periode dihitung ulang dari penutupan akhir yang baru. Tangkapan layar yang belum disertakan dalam laporan terkirim dihapus setelah satu hari. Pembatasan akun yang aktif hanya menyimpan keputusan minimum untuk pelaksanaan, peninjauan, dan banding. Setelah kasus asli dihapus, Anda tetap dapat mengajukan banding melalui email dukungan dengan ID pembatasan; pengelola dapat mencabutnya melalui daftar akun yang dibatasi. |
-| Log layanan | Dapat dibuat untuk keamanan, keandalan, dan pemecahan masalah, serta dapat memuat rincian teknis permintaan atau kesalahan. Masa penyimpanan tetap belum ditetapkan. |
-
-Masa penyimpanan atau kriteria penghapusan untuk catatan akun yang dihapus dan ID penyedia, catatan pembelian dan pemenuhan, laporan keselamatan, serta log layanan belum ditetapkan. Aturan tersebut dan dasar hukum setiap tujuan harus ditinjau sebelum kebijakan diterbitkan.
+| Log layanan | Dapat dibuat untuk keamanan, keandalan, dan pemecahan masalah, serta dapat memuat rincian teknis permintaan atau kesalahan. Hanya disimpan selama jangka waktu yang wajar untuk diagnostik, keamanan, dan operasional layanan, lalu dibersihkan secara berkala. |
 
 ## 9. Hak Privasi Anda
 
@@ -152,15 +150,15 @@ Bergantung pada tempat tinggal Anda, hukum yang berlaku dapat memberikan hak unt
 | Penghapusan akun | “Saya” → “Hapus Akun” → “Hapus akun” |
 | Pertanyaan & Permintaan | Hubungi detourpost@aivolo.studio |
 
-**Saat akun dihapus:** Akun dinonaktifkan, sesinya dicabut, dan data profil serta notifikasi dihapus. Pengiriman yang belum berangkat dibatalkan; surat yang sudah berangkat tetap mengikuti rencana pengiriman. Menghapus akun aplikasi tidak membatalkan keanggotaan yang ditagihkan melalui Apple; kelola atau batalkan melalui pengaturan langganan akun Apple Anda. Layanan saat ini tetap menyimpan catatan akun yang dihapus dan ID penyedia masuk; lihat Bagian 8.
+**Saat akun dihapus:** Akun dinonaktifkan, sesinya dicabut, dan data profil serta notifikasi dihapus. Pengiriman yang belum berangkat dibatalkan; surat yang sudah berangkat tetap mengikuti rencana pengiriman. Menghapus akun aplikasi tidak membatalkan keanggotaan yang ditagihkan melalui Apple; kelola atau batalkan melalui pengaturan langganan akun Apple Anda. ID penyedia masuk dan catatan terkait akun yang dihapus disimpan selama 90 hari setelah penghapusan lalu dibersihkan secara otomatis; lihat Bagian 8.
 
 Kami akan menangani permintaan sesuai hukum yang berlaku. Waktu penanganan bergantung pada jenis permintaan; kami tidak menjanjikan batas waktu umum.
 
 ## 10. Anak di bawah umur
 
-Aplikasi ditujukan bagi orang yang memenuhi usia minimum yang berlaku, sekurang-kurangnya 17 tahun dan dapat berbeda di wilayah tertentu. Saat pendaftaran, aplikasi memeriksa pada perangkat Anda apakah bulan dan tahun lahir yang Anda masukkan serta wilayah yang dipilih memenuhi persyaratan usia. Bulan dan tahun lahir disimpan dalam data aplikasi di perangkat Anda dan tidak dikirim ke atau disimpan di server kami.
+Aplikasi ditujukan bagi orang yang berusia sekurang-kurangnya 17 tahun. Saat pendaftaran, aplikasi memeriksa pada perangkat Anda apakah bulan dan tahun lahir yang Anda masukkan menunjukkan usia sekurang-kurangnya 17 tahun. Bulan dan tahun lahir disimpan dalam data aplikasi di perangkat Anda dan tidak dikirim ke atau disimpan di server kami.
 
-Jika Anda yakin seseorang mungkin belum mencapai usia minimum yang berlaku, hubungi detourpost@aivolo.studio. Jika Yong Wang mengetahui hal tersebut, ia akan berupaya secara wajar untuk meninjaunya dan mengambil langkah yang diwajibkan hukum. Tidak ada batas waktu peninjauan atau balasan tertentu yang dijanjikan. Wali juga dapat menghubungi alamat tersebut.
+Jika Anda yakin seseorang yang berusia di bawah 17 tahun mungkin telah mendaftar, hubungi detourpost@aivolo.studio. Jika Yong Wang mengetahui hal tersebut, ia akan berupaya secara wajar untuk meninjaunya dan mengambil langkah yang diwajibkan hukum. Tidak ada batas waktu peninjauan atau balasan tertentu yang dijanjikan. Wali juga dapat menghubungi alamat tersebut.
 
 ## 11. Tindakan Keamanan
 

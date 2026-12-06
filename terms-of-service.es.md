@@ -1,6 +1,6 @@
 # Condiciones de servicio de Detour Post
 
-**Borrador de revisión interna · actualizado el 6 de octubre de 2026 · no publicado ni vigente · revisión jurídica y lingüística en curso.**
+**Entrada en vigor: 6 de diciembre de 2026. Última actualización: 6 de diciembre de 2026.**
 
 ****
 

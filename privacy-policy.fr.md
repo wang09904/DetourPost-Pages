@@ -1,6 +1,6 @@
 # Politique de confidentialité de Detour Post
 
-**Brouillon de révision interne · mis à jour le 6 octobre 2026 · non publié et sans effet · examens juridique et linguistique en cours.**
+**Entrée en vigueur le 6 décembre 2026. Dernière mise à jour le 6 décembre 2026.**
 
 ---
 
@@ -20,7 +20,7 @@ Notre principe fondamental est simple : **Vos lettres sont privées entre vous e
 |---|---|---|
 | Compte et identité de connexion | Identifiant du compte, identifiant du fournisseur de connexion et adresse e-mail vérifiée transmis par Apple ou Google | Nécessaires pour créer et authentifier le compte |
 | Identifiants de connexion | Jetons de session ; le service conserve une empreinte de chaque jeton | Nécessaires pour un accès sécurisé |
-| Mois et année de naissance et région choisie | L’App vérifie sur votre appareil l’âge requis à partir du mois et de l’année indiqués et de la région sélectionnée | Nécessaires à l’inscription. Le mois et l’année de naissance restent dans les données de l’App sur votre appareil, où vous pouvez les consulter et les modifier ; le mois et l’année de naissance ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci. Le service conserve séparément la version de la règle appliquée et la région de connexion |
+| Mois et année de naissance et région choisie | L’App vérifie sur votre appareil, à partir du mois et de l’année de naissance indiqués, que vous avez au moins 17 ans ; la région sélectionnée sert à confirmer la disponibilité du service | Nécessaires à l’inscription. Le mois et l’année de naissance restent dans les données de l’App sur votre appareil, où vous pouvez les consulter et les modifier ; le mois et l’année de naissance ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci. Le service conserve séparément la version de la règle appliquée et la région de connexion |
 | Nom affiché | Nom visible par les personnes avec lesquelles vous échangez des lettres | Obligatoire pour finaliser l’inscription ; modifiable ensuite dans le profil |
 | Ville | Ville choisie pour envoyer des lettres, avec les données du lieu enregistrées par l’Application | Obligatoire pour l’inscription et l’envoi de lettres |
 | Informations sur vos correspondants | Statut de la relation, codes d'invitation et codes secrets de réception des lettres | Obligatoire pour échanger des lettres |
@@ -63,7 +63,7 @@ Notre principe fondamental est simple : **Vos lettres sont privées entre vous e
 | Diagnostic et stabilité du service | Journaux opérationnels |
 | Demandes relatives aux droits et réclamations | Informations que vous nous fournissez |
 
-La base juridique de chaque traitement dépend du droit applicable et des circonstances propres au traitement. Ce projet n’attribue pas encore de base juridique à chaque finalité. Cette analyse doit être achevée avant publication ; nous ne nous appuierons pas sur une base qui ne s’applique pas au regard du droit concerné.
+La base juridique de chaque traitement dépend du droit applicable et des circonstances propres au traitement. Nous ne nous appuierons pas sur une base qui ne s’applique pas au regard du droit concerné.
 
 ## 4. Chiffrement de bout en bout
 
@@ -130,14 +130,12 @@ L’application iOS ne contient aucun SDK tiers de suivi, de publicité ou d’a
 | Informations | Durée de conservation |
 |---|---|
 | Mois et année de naissance | Le mois et l’année de naissance sont conservés dans les données de l’App associées à votre compte sur votre appareil ; vous pouvez les consulter et les modifier dans votre profil. Le mois et l’année de naissance ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci. |
-| Compte et identité de connexion | La suppression du compte le désactive, révoque les sessions et supprime les données de profil et de notification. La conception actuelle conserve l’enregistrement du compte supprimé et l’identifiant du fournisseur de connexion ; aucune échéance fixe de suppression n’est définie. |
+| Compte et identité de connexion | La suppression du compte le désactive immédiatement, révoque les sessions et supprime les données de profil et de notification. Les identifiants du fournisseur de connexion, les contacts, les listes de blocage et les liens nécessaires aux lettres terminées sont automatiquement supprimés 90 jours après la suppression du compte (si une livraison en cours ou une obligation légale subsiste, seul le minimum nécessaire est conservé jusqu’à son terme). |
 | Contenu chiffré des lettres | Le nettoyage du contenu chiffré côté serveur commence après confirmation de l’enregistrement complet de la lettre sur l’appareil du destinataire. À défaut, la lettre devient indisponible 90 jours après sa mise à disposition pour le destinataire (à partir de l’heure prévue pour une lettre programmée), puis entre dans le processus de nettoyage. L’expiration de ce délai ne rétablit pas le compte supprimé de l’expéditeur. |
-| Données d’achat et d’exécution | Conservées pour gérer les achats, les remboursements et les livraisons déjà commencées. Aucune durée fixe n’est définie à ce stade. |
+| Données d’achat et d’exécution | Conservées pendant la durée nécessaire à la gestion des achats, des remboursements et des livraisons, ainsi qu’au respect des obligations légales et comptables applicables, puis supprimées ou dépersonnalisées. |
 | Jetons de notification push | Les préférences de l’App déterminent les notifications envoyées ; l’autorisation iOS contrôle leur affichage sur l’appareil. La suppression du compte supprime son jeton d’appareil ; les jetons déclarés invalides par APNs sont désactivés. |
 | Signalements de sécurité | La description, les captures, les précisions ou contestations et les données identifiantes du dossier sont supprimées 90 jours après sa clôture définitive. Une contestation recevable qui rouvre le dossier fait repartir ce délai à la nouvelle clôture définitive. Les captures non jointes à un signalement envoyé sont supprimées après un jour. Une restriction active ne conserve que la décision minimale nécessaire à son application, sa révision et sa contestation. Après suppression du dossier initial, vous pouvez toujours contester par e-mail auprès de l’assistance avec l’identifiant de restriction ; l’exploitant peut lever celle-ci depuis la liste des comptes restreints. |
-| Journaux du service | Peuvent être créés pour la sécurité, la fiabilité et le diagnostic, et contenir des détails techniques de requêtes ou d’erreurs. Aucune durée fixe n’est définie. |
-
-Les durées de conservation ou critères de suppression des enregistrements de comptes supprimés et identifiants de fournisseurs, des données d’achat et d’exécution, des signalements de sécurité et des journaux du service ne sont pas encore arrêtés. Ces règles et la base juridique de chaque finalité doivent être examinées avant publication.
+| Journaux du service | Peuvent être créés pour la sécurité, la fiabilité et le diagnostic, et contenir des détails techniques de requêtes ou d’erreurs. Ils ne sont conservés que pendant la durée raisonnablement nécessaire au diagnostic, à la sécurité et à l’exploitation du service, et sont purgés périodiquement. |
 
 ## 9. Vos droits en matière de confidentialité
 
@@ -152,15 +150,15 @@ Selon votre lieu de résidence, le droit applicable peut vous accorder des droit
 | Suppression du compte | « Moi » → « Supprimer le compte » → « Supprimer le compte » |
 | Questions et demandes de renseignements | Contacter detourpost@aivolo.studio |
 
-**Lors de la suppression du compte :** Le compte est désactivé, ses sessions sont révoquées et les données de profil et de notification sont supprimées. Les envois non partis sont annulés ; les lettres déjà parties suivent leur plan de livraison. Supprimer le compte de l’Application ne résilie pas un abonnement facturé par Apple ; gérez-le ou résiliez-le dans les réglages d’abonnement de votre compte Apple. Le service conserve actuellement un enregistrement du compte supprimé et l’identifiant du fournisseur de connexion ; voir la section 8.
+**Lors de la suppression du compte :** Le compte est désactivé, ses sessions sont révoquées et les données de profil et de notification sont supprimées. Les envois non partis sont annulés ; les lettres déjà parties suivent leur plan de livraison. Supprimer le compte de l’Application ne résilie pas un abonnement facturé par Apple ; gérez-le ou résiliez-le dans les réglages d’abonnement de votre compte Apple. Les identifiants de connexion et enregistrements associés au compte supprimé sont conservés 90 jours après la suppression, puis automatiquement purgés ; voir la section 8.
 
 Nous traiterons les demandes conformément au droit applicable. Le délai dépendra de la nature de la demande ; aucun délai général n’est promis.
 
 ## 10. Mineurs
 
-L’App s’adresse aux personnes ayant l’âge minimum applicable, qui est d’au moins 17 ans et peut varier selon les régions. Lors de l’inscription, l’App vérifie sur votre appareil, à partir du mois et de l’année de naissance que vous indiquez et de la région choisie, si vous remplissez le critère d’âge applicable. Le mois et l’année de naissance restent dans les données de l’App sur votre appareil et ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci.
+L’App s’adresse aux personnes âgées d’au moins 17 ans. Lors de l’inscription, l’App vérifie sur votre appareil, à partir du mois et de l’année de naissance que vous indiquez, si vous avez au moins 17 ans. Le mois et l’année de naissance restent dans les données de l’App sur votre appareil et ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci.
 
-Si vous pensez qu’une personne n’a peut-être pas l’âge minimum requis, écrivez à detourpost@aivolo.studio. Si Yong Wang prend connaissance de la situation, il fera des efforts raisonnables pour l’examiner et prendre les mesures exigées par le droit applicable. Aucun délai fixe d’examen ou de réponse n’est promis. Les parents ou tuteurs peuvent également écrire à cette adresse.
+Si vous pensez qu’une personne de moins de 17 ans s’est peut-être inscrite, écrivez à detourpost@aivolo.studio. Si Yong Wang prend connaissance de la situation, il fera des efforts raisonnables pour l’examiner et prendre les mesures exigées par le droit applicable. Aucun délai fixe d’examen ou de réponse n’est promis. Les parents ou tuteurs peuvent également écrire à cette adresse.
 
 ## 11. Mesures de sécurité
 
