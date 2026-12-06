@@ -82,7 +82,8 @@ a:hover {
 }
 
 a:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--postal-sea);
   outline-offset: 3px;
   border-radius: 6px;
@@ -113,12 +114,12 @@ summary:focus-visible {
 }
 
 /* ===========================
-   Top Header & Legal Nav
+   Top Header & Page Language Switcher
    =========================== */
 
 .site-nav {
   border-bottom: 1px solid var(--line-soft);
-  background: rgba(250, 245, 235, 0.9);
+  background: rgba(250, 245, 235, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   position: sticky;
@@ -187,7 +188,7 @@ summary:focus-visible {
   font-weight: 600;
 }
 
-/* 12-Language Legal Popover (Pure HTML <details>, zero JS required) */
+/* Page Language Switcher Dropdown */
 .lang-menu {
   position: relative;
 }
@@ -197,15 +198,15 @@ summary:focus-visible {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 0.83rem;
   font-weight: 600;
   color: var(--postal-sea);
   background: var(--card-surface);
   border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 5px 11px;
+  padding: 5px 12px;
   user-select: none;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
@@ -225,10 +226,17 @@ summary:focus-visible {
   border-color: var(--postal-sea);
 }
 
+.lang-globe {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
 .lang-chevron {
   width: 12px;
   height: 12px;
   transition: transform 0.16s ease;
+  flex-shrink: 0;
 }
 
 .lang-menu[open] .lang-chevron {
@@ -239,71 +247,58 @@ summary:focus-visible {
   position: absolute;
   right: 0;
   top: calc(100% + 10px);
-  width: min(560px, calc(100vw - 32px));
+  width: 224px;
+  max-height: 75vh;
+  overflow-y: auto;
   background: var(--card-surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  box-shadow: 0 14px 36px rgba(31, 46, 48, 0.14);
-  padding: 16px;
+  box-shadow: 0 14px 36px rgba(31, 46, 48, 0.15);
+  padding: 6px;
   z-index: 50;
-}
-
-.lang-panel-head {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 10px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--line-soft);
+  flex-direction: column;
+  gap: 2px;
 }
 
-.lang-panel-title {
-  font-family: var(--font-serif);
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--deep-ink);
-}
-
-.lang-panel-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px 14px;
-}
-
-.lang-row {
+.lang-option {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  padding: 5px 6px;
-  border-radius: 7px;
-  font-size: 0.8rem;
-}
-
-.lang-row:hover {
-  background: var(--outgoing-paper);
-}
-
-.lang-label {
+  gap: 10px;
+  padding: 8px 11px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
   color: var(--deep-ink);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.lang-doc-links {
-  display: inline-flex;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.lang-doc-links a {
-  text-decoration: none;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
   font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
 }
 
-.lang-doc-links a:hover {
-  text-decoration: underline;
+.lang-option:hover {
+  background: var(--outgoing-paper);
+  color: var(--postal-sea);
+}
+
+.lang-option.is-active {
+  background: rgba(20, 99, 99, 0.1);
+  color: var(--postal-sea);
+  font-weight: 700;
+}
+
+.lang-check {
+  opacity: 0;
+  font-size: 0.85rem;
+  color: var(--postal-sea);
+}
+
+.lang-option.is-active .lang-check {
+  opacity: 1;
 }
 
 /* ===========================
@@ -311,13 +306,13 @@ summary:focus-visible {
    =========================== */
 
 .hero {
-  padding: 46px 0 36px;
+  padding: 40px 0 34px;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
-  gap: 44px;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 42px;
   align-items: center;
 }
 
@@ -340,14 +335,15 @@ summary:focus-visible {
   border-radius: 50%;
   background: var(--burgundy);
   display: inline-block;
+  flex-shrink: 0;
 }
 
 .hero-title {
   margin: 0 0 20px;
   font-family: var(--font-serif);
-  font-size: clamp(2.15rem, 3.8vw, 3.1rem);
+  font-size: clamp(2.1rem, 3.6vw, 3.05rem);
   font-weight: 700;
-  line-height: 1.13;
+  line-height: 1.15;
   letter-spacing: -0.02em;
   color: var(--deep-ink);
 }
@@ -412,7 +408,7 @@ summary:focus-visible {
 }
 
 /* ===========================
-   Right Column: Postal Desk Composition + Screenshot Slot
+   Right Column: Real iOS App Screenshot + Postal Artifacts
    =========================== */
 
 .postal-stage {
@@ -420,17 +416,12 @@ summary:focus-visible {
   background: var(--outgoing-paper);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 24px;
+  padding: 22px 24px;
   box-shadow:
     inset 0 0 0 6px var(--card-surface),
     inset 0 0 0 7px rgba(196, 186, 166, 0.45),
     0 18px 40px rgba(31, 46, 48, 0.08);
   overflow: hidden;
-  min-height: 420px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 18px;
 }
 
 .route-arc {
@@ -442,34 +433,42 @@ summary:focus-visible {
   opacity: 0.72;
 }
 
-.stage-top {
+.stage-collage {
   position: relative;
   z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.stage-artifacts {
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 22px;
+  padding: 6px 0;
 }
 
 .courier-gliding {
-  width: 182px;
+  width: 168px;
+  max-width: 100%;
   height: auto;
   display: block;
   filter: drop-shadow(0 8px 14px rgba(31, 46, 48, 0.14));
-  transform: translateY(-2px);
+  transform: translateX(-4px);
 }
 
 .stamp-cluster {
   position: relative;
   display: flex;
   align-items: flex-start;
-  gap: 0;
-  padding-top: 2px;
-  padding-right: 4px;
+  justify-content: center;
 }
 
 .stamp-art {
-  width: 74px;
+  width: 68px;
   height: auto;
   display: block;
   filter: drop-shadow(0 6px 10px rgba(31, 46, 48, 0.15));
@@ -477,134 +476,79 @@ summary:focus-visible {
 }
 
 .stamp-art.stamp-back {
-  transform: rotate(-7deg) translate(12px, 6px);
-  opacity: 0.94;
+  transform: rotate(-8deg) translate(10px, 6px);
+  opacity: 0.95;
 }
 
 .stamp-art.stamp-front {
-  transform: rotate(5deg);
+  transform: rotate(6deg);
   position: relative;
   z-index: 2;
 }
 
 .stamp-cluster:hover .stamp-front {
-  transform: rotate(7deg) translateY(-3px);
-}
-
-.stage-middle {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: 16px;
-  align-items: end;
+  transform: rotate(8deg) translateY(-3px);
 }
 
 .envelope-showcase {
   position: relative;
-  padding-bottom: 6px;
+  width: 100%;
+  max-width: 190px;
 }
 
 .envelope-art {
   width: 100%;
-  max-width: 240px;
   height: auto;
   display: block;
-  transform: rotate(-3deg);
-  filter: drop-shadow(0 12px 18px rgba(31, 46, 48, 0.16));
+  transform: rotate(-4deg);
+  filter: drop-shadow(0 10px 16px rgba(31, 46, 48, 0.16));
 }
 
 .wax-seal-art {
   position: absolute;
   left: 49%;
   top: 50%;
-  width: 44px;
-  height: 45px;
-  transform: translate(-50%, -50%) rotate(-3deg);
+  width: 36px;
+  height: 37px;
+  transform: translate(-50%, -50%) rotate(-4deg);
   filter: drop-shadow(0 3px 6px rgba(31, 46, 48, 0.25));
 }
 
 .postmark-art {
   position: absolute;
-  right: 2px;
+  right: -12px;
   top: -18px;
-  width: 96px;
+  width: 78px;
   height: auto;
-  opacity: 0.55;
-  transform: rotate(9deg);
+  opacity: 0.5;
+  transform: rotate(10deg);
   pointer-events: none;
 }
 
-/* Designed Screenshot Placeholder Frame (explicitly marked to replace with final App Store screenshots) */
-.screenshot-slot {
-  background: var(--card-surface);
-  border: 1.5px dashed rgba(20, 99, 99, 0.45);
-  border-radius: 18px;
-  padding: 16px 14px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 224px;
-  box-shadow: 0 6px 18px rgba(31, 46, 48, 0.06);
-}
-
-.slot-notch {
-  width: 46px;
-  height: 5px;
-  border-radius: 99px;
-  background: rgba(31, 46, 48, 0.14);
-  margin: 0 auto 4px;
-}
-
-.slot-paper-lines {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 6px 4px;
-}
-
-.slot-line {
-  height: 7px;
-  border-radius: 4px;
-  background: rgba(196, 186, 166, 0.36);
-}
-
-.slot-line.short {
-  width: 62%;
-}
-
-.slot-line.medium {
-  width: 84%;
-}
-
-.slot-label-wrap {
-  border-top: 1px solid var(--line-soft);
-  padding-top: 10px;
-  text-align: center;
-}
-
-.slot-tag {
-  display: inline-block;
-  font-family: var(--font-sans);
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  color: var(--postal-sea);
-  background: rgba(20, 99, 99, 0.09);
-  padding: 3px 9px;
-  border-radius: 999px;
-  margin-bottom: 7px;
-}
-
-.slot-note {
+/* Real iPhone Screenshot Frame */
+.phone-mockup {
   margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.76rem;
-  line-height: 1.45;
-  color: var(--ink-subtle);
+  display: flex;
+  justify-content: center;
+}
+
+.phone-bezel {
+  width: 222px;
+  padding: 7px;
+  background: var(--deep-ink);
+  border-radius: 34px;
+  border: 1.5px solid rgba(31, 46, 48, 0.9);
+  box-shadow:
+    0 20px 42px rgba(31, 46, 48, 0.22),
+    0 4px 12px rgba(31, 46, 48, 0.12);
+}
+
+.phone-screen {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 27px;
+  background: var(--warm-paper);
 }
 
 /* ===========================
@@ -858,7 +802,7 @@ summary:focus-visible {
    Responsive Breakpoints
    =========================== */
 
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .hero {
     padding: 32px 0 28px;
   }
@@ -868,8 +812,10 @@ summary:focus-visible {
     gap: 30px;
   }
 
-  .postal-stage {
-    min-height: 360px;
+  .stage-collage {
+    grid-template-columns: minmax(0, 0.9fr) auto;
+    max-width: 520px;
+    margin: 0 auto;
   }
 
   .faq-grid {
@@ -913,48 +859,48 @@ summary:focus-visible {
   .lang-panel {
     left: 0;
     right: auto;
-    width: calc(100vw - 36px);
-  }
-
-  .lang-panel-grid {
-    grid-template-columns: 1fr;
+    width: 216px;
   }
 
   .postal-stage {
     padding: 18px;
   }
 
+  .stage-collage {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .stage-artifacts {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+  }
+
   .courier-gliding {
-    width: 142px;
+    width: 126px;
+    transform: none;
   }
 
   .stamp-art {
-    width: 58px;
-  }
-
-  .stage-middle {
-    grid-template-columns: 1fr;
-    gap: 16px;
+    width: 48px;
   }
 
   .envelope-showcase {
-    display: flex;
-    justify-content: center;
-    padding-top: 8px;
+    display: none;
   }
 
-  .envelope-art {
-    max-width: 220px;
+  .phone-bezel {
+    width: 238px;
+    padding: 7px;
+    border-radius: 36px;
   }
 
-  .postmark-art {
-    right: 16px;
-    top: -6px;
-    width: 78px;
-  }
-
-  .screenshot-slot {
-    min-height: 176px;
+  .phone-screen {
+    border-radius: 29px;
   }
 
   .pricing-card {

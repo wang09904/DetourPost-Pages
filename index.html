@@ -70,41 +70,40 @@
       <div class="container site-nav-inner">
         <a class="brand" href="./">
           <img class="brand-icon" src="assets/app-icon.png" alt="Detour Post app icon" width="36" height="36">
-          <span class="brand-name">Detour Post</span>
+          <span class="brand-name" data-i18n="brand">Detour Post</span>
         </a>
 
-        <nav class="nav-links" aria-label="Legal and support navigation">
-          <a href="privacy-en.html">Privacy</a>
-          <a href="terms-en.html">Terms</a>
-          <a href="support-en.html">Support</a>
-          <a class="nav-legal-all" href="legal.html">All legal documents</a>
+        <nav class="nav-links" aria-label="Primary and language navigation">
+          <a href="privacy-en.html" data-doc-type="privacy" data-i18n="navPrivacy">Privacy</a>
+          <a href="terms-en.html" data-doc-type="terms" data-i18n="navTerms">Terms</a>
+          <a href="support-en.html" data-doc-type="support" data-i18n="navSupport">Support</a>
+          <a class="nav-legal-all" href="legal.html" data-i18n="navAllLegal">All legal documents</a>
 
           <details class="lang-menu" id="lang-menu">
-            <summary aria-label="Legal documents in 12 languages">
-              <span>12 languages</span>
+            <summary aria-label="Switch page language">
+              <svg class="lang-globe" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.35"/>
+                <ellipse cx="8" cy="8" rx="3.1" ry="6.25" stroke="currentColor" stroke-width="1.25"/>
+                <path d="M2.2 6h11.6M2.2 10h11.6" stroke="currentColor" stroke-width="1.2"/>
+              </svg>
+              <span id="current-lang-label">English</span>
               <svg class="lang-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
                 <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </summary>
-            <div class="lang-panel" role="region" aria-label="12-language legal links">
-              <div class="lang-panel-head">
-                <span class="lang-panel-title">Privacy, Terms &amp; Support</span>
-                <a href="legal.html">Full index →</a>
-              </div>
-              <div class="lang-panel-grid">
-                <div class="lang-row"><span class="lang-label">English</span><span class="lang-doc-links"><a href="privacy-en.html">Privacy</a><a href="terms-en.html">Terms</a><a href="support-en.html">Support</a></span></div>
-                <div class="lang-row"><span class="lang-label">简体中文</span><span class="lang-doc-links"><a href="privacy-zh-Hans.html">隐私</a><a href="terms-zh-Hans.html">条款</a><a href="support-zh-Hans.html">帮助</a></span></div>
-                <div class="lang-row"><span class="lang-label">繁體中文</span><span class="lang-doc-links"><a href="privacy-zh-Hant.html">隱私</a><a href="terms-zh-Hant.html">條款</a><a href="support-zh-Hant.html">協助</a></span></div>
-                <div class="lang-row"><span class="lang-label">日本語</span><span class="lang-doc-links"><a href="privacy-ja.html">プライバシー</a><a href="terms-ja.html">規約</a><a href="support-ja.html">サポート</a></span></div>
-                <div class="lang-row"><span class="lang-label">한국어</span><span class="lang-doc-links"><a href="privacy-ko.html">개인정보</a><a href="terms-ko.html">약관</a><a href="support-ko.html">지원</a></span></div>
-                <div class="lang-row"><span class="lang-label">Español</span><span class="lang-doc-links"><a href="privacy-es.html">Privacidad</a><a href="terms-es.html">Términos</a><a href="support-es.html">Ayuda</a></span></div>
-                <div class="lang-row"><span class="lang-label">Deutsch</span><span class="lang-doc-links"><a href="privacy-de.html">Datenschutz</a><a href="terms-de.html">AGB</a><a href="support-de.html">Hilfe</a></span></div>
-                <div class="lang-row"><span class="lang-label">Français</span><span class="lang-doc-links"><a href="privacy-fr.html">Privacité</a><a href="terms-fr.html">Conditions</a><a href="support-fr.html">Aide</a></span></div>
-                <div class="lang-row"><span class="lang-label">Português (BR)</span><span class="lang-doc-links"><a href="privacy-pt-BR.html">Privacidade</a><a href="terms-pt-BR.html">Termos</a><a href="support-pt-BR.html">Ajuda</a></span></div>
-                <div class="lang-row"><span class="lang-label">ไทย</span><span class="lang-doc-links"><a href="privacy-th.html">ความเป็นส่วนตัว</a><a href="terms-th.html">ข้อกำหนด</a><a href="support-th.html">ช่วยเหลือ</a></span></div>
-                <div class="lang-row"><span class="lang-label">Bahasa Indonesia</span><span class="lang-doc-links"><a href="privacy-id.html">Privasi</a><a href="terms-id.html">Ketentuan</a><a href="support-id.html">Bantuan</a></span></div>
-                <div class="lang-row"><span class="lang-label">Русский</span><span class="lang-doc-links"><a href="privacy-ru.html">Приватность</a><a href="terms-ru.html">Условия</a><a href="support-ru.html">Помощь</a></span></div>
-              </div>
+            <div class="lang-panel" role="menu" aria-label="Choose page language">
+              <button type="button" class="lang-option is-active" data-lang="en" aria-pressed="true"><span>English</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="zh-Hans" aria-pressed="false"><span>简体中文</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="zh-Hant" aria-pressed="false"><span>繁體中文</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ja" aria-pressed="false"><span>日本語</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ko" aria-pressed="false"><span>한국어</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="es" aria-pressed="false"><span>Español</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="de" aria-pressed="false"><span>Deutsch</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="fr" aria-pressed="false"><span>Français</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="pt-BR" aria-pressed="false"><span>Português (Brasil)</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="th" aria-pressed="false"><span>ไทย</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="id" aria-pressed="false"><span>Bahasa Indonesia</span><span class="lang-check" aria-hidden="true">✓</span></button>
+              <button type="button" class="lang-option" data-lang="ru" aria-pressed="false"><span>Русский</span><span class="lang-check" aria-hidden="true">✓</span></button>
             </div>
           </details>
         </nav>
@@ -117,14 +116,14 @@
           <div class="hero-copy-col">
             <p class="hero-kicker">
               <span class="hero-kicker-dot" aria-hidden="true"></span>
-              iOS 17+ · Ages 17+ · End-to-End Encrypted
+              <span data-i18n="kicker">iOS 17+ · Ages 17+ · End-to-End Encrypted</span>
             </p>
-            <h1 class="hero-title">Slow letters for the people you know.</h1>
+            <h1 class="hero-title" data-i18n="heroTitle">Slow letters for the people you know.</h1>
 
             <div class="hero-copy">
-              <p>Write to a partner or a close friend—someone you already know, not a stranger you matched with.</p>
-              <p>A courier carries your letter the real distance between your two cities: a few hours across town, or several days across the world.</p>
-              <p>There is no chat, no read receipts, and only the two of you can read what you send.</p>
+              <p data-i18n="heroP1">Write to a partner or a close friend—someone you already know, not a stranger you matched with.</p>
+              <p data-i18n="heroP2">A courier carries your letter the real distance between your two cities: a few hours across town, or several days across the world.</p>
+              <p data-i18n="heroP3">There is no chat, no read receipts, and only the two of you can read what you send.</p>
             </div>
 
             <div class="hero-actions">
@@ -133,54 +132,50 @@
                   <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
                   <path d="M4.5 7L12 12.8L19.5 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span>Coming soon to the App Store</span>
+                <span data-i18n="comingSoon">Coming soon to the App Store</span>
               </span>
               <p class="hero-meta-note">
-                Questions or support: <a href="mailto:detourpost@aivolo.studio">detourpost@aivolo.studio</a>
+                <span data-i18n="heroSupportPrefix">Questions or support:</span>
+                <a href="mailto:detourpost@aivolo.studio">detourpost@aivolo.studio</a>
               </p>
             </div>
           </div>
 
-          <div class="postal-stage" aria-label="Detour Post stationery artwork and upcoming App Store screenshot slot">
-            <svg class="route-arc" viewBox="0 0 500 420" fill="none" aria-hidden="true" preserveAspectRatio="none">
-              <path d="M 46 334 Q 210 112 436 126" stroke="#C4BAA6" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round"/>
-              <circle cx="46" cy="334" r="5" fill="#146363"/>
-              <circle cx="46" cy="334" r="10" stroke="#146363" stroke-opacity="0.3" stroke-width="1.5"/>
-              <circle cx="436" cy="126" r="5" fill="#94262E"/>
-              <circle cx="436" cy="126" r="10" stroke="#94262E" stroke-opacity="0.3" stroke-width="1.5"/>
+          <div class="postal-stage" aria-label="Detour Post iOS app screenshot and stationery artwork">
+            <svg class="route-arc" viewBox="0 0 500 500" fill="none" aria-hidden="true" preserveAspectRatio="none">
+              <path d="M 38 424 Q 165 180 358 118" stroke="#C4BAA6" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round"/>
+              <circle cx="38" cy="424" r="4.5" fill="#146363"/>
+              <circle cx="38" cy="424" r="9.5" stroke="#146363" stroke-opacity="0.28" stroke-width="1.5"/>
             </svg>
 
-            <div class="stage-top">
-              <img class="courier-gliding" src="assets/courier-pigeon-gliding.png" alt="Illustrated postal pigeon courier carrying a teal satchel in flight" width="640" height="359">
-              <div class="stamp-cluster" aria-hidden="true">
-                <img class="stamp-art stamp-back" src="assets/stamp-streetlamp.png" alt="" width="268" height="420">
-                <img class="stamp-art stamp-front" src="assets/stamp-golden-voyage.png" alt="" width="283" height="420">
-              </div>
-            </div>
+            <div class="stage-collage">
+              <div class="stage-artifacts" aria-hidden="true">
+                <img class="courier-gliding" src="assets/courier-pigeon-gliding.png" alt="" width="640" height="359">
 
-            <div class="stage-middle">
-              <div class="envelope-showcase">
-                <img class="postmark-art" src="assets/moment-postmark.png" alt="" aria-hidden="true" width="320" height="229">
-                <img class="envelope-art" src="assets/envelope-airmail.png" alt="Vintage airmail envelope sealed with a red heart wax seal" width="480" height="351">
-                <img class="wax-seal-art" src="assets/heart-wax-seal.png" alt="" aria-hidden="true" width="88" height="90">
-              </div>
-
-              <div class="screenshot-slot" aria-label="Placeholder for upcoming App Store screenshots">
-                <div>
-                  <div class="slot-notch" aria-hidden="true"></div>
-                  <div class="slot-paper-lines" aria-hidden="true">
-                    <div class="slot-line medium"></div>
-                    <div class="slot-line"></div>
-                    <div class="slot-line short"></div>
-                    <div class="slot-line medium"></div>
-                    <div class="slot-line"></div>
-                  </div>
+                <div class="stamp-cluster">
+                  <img class="stamp-art stamp-back" src="assets/stamp-streetlamp.png" alt="" width="268" height="420">
+                  <img class="stamp-art stamp-front" src="assets/stamp-golden-voyage.png" alt="" width="283" height="420">
                 </div>
-                <div class="slot-label-wrap">
-                  <span class="slot-tag">Screenshots pending</span>
-                  <p class="slot-note">Placeholder for final App Store screenshots—to be replaced once store assets are ready.</p>
+
+                <div class="envelope-showcase">
+                  <img class="postmark-art" src="assets/moment-postmark.png" alt="" width="320" height="229">
+                  <img class="envelope-art" src="assets/envelope-airmail.png" alt="" width="480" height="351">
+                  <img class="wax-seal-art" src="assets/heart-wax-seal.png" alt="" width="88" height="90">
                 </div>
               </div>
+
+              <figure class="phone-mockup">
+                <div class="phone-bezel">
+                  <img
+                    id="hero-app-screenshot"
+                    class="phone-screen"
+                    src="assets/app-screenshot-station.png"
+                    alt="Detour Post iOS app Station screen showing illustrated scenic letter paper, envelopes, and bottom navigation tabs"
+                    width="680"
+                    height="1474"
+                  >
+                </div>
+              </figure>
             </div>
           </div>
         </div>
@@ -190,8 +185,8 @@
         <div class="container">
           <div class="pricing-card">
             <div>
-              <p class="section-eyebrow">Pricing</p>
-              <p class="pricing-text">It is free to download, and receiving letters is always free. In the app, 1 coin is $0.49 and 10 coins are $4.90. An optional monthly membership is $3.99 for the first month if you are eligible, then $5.99 a month.</p>
+              <p class="section-eyebrow" data-i18n="pricingLabel">Pricing</p>
+              <p class="pricing-text" data-i18n="pricingText">It is free to download, and receiving letters is always free. In the app, 1 coin is $0.49 and 10 coins are $4.90. An optional monthly membership is $3.99 for the first month if you are eligible, then $5.99 a month.</p>
             </div>
             <img class="courier-standing" src="assets/courier-pigeon-standing.png" alt="" aria-hidden="true" width="300" height="385">
           </div>
@@ -200,36 +195,36 @@
 
       <section class="faq-section" id="faq" aria-labelledby="faq-heading">
         <div class="container">
-          <h2 class="section-heading" id="faq-heading">Questions</h2>
+          <h2 class="section-heading" id="faq-heading" data-i18n="faqHeading">Questions</h2>
           <div class="faq-grid">
             <article class="faq-item">
-              <h3>Is Detour Post free?</h3>
-              <p>It is free to download, and receiving letters is always free. Coins and an optional monthly membership are sold in the app.</p>
+              <h3 data-i18n="faq1Q">Is Detour Post free?</h3>
+              <p data-i18n="faq1A">It is free to download, and receiving letters is always free. Coins and an optional monthly membership are sold in the app.</p>
             </article>
 
             <article class="faq-item">
-              <h3>Who can send me letters?</h3>
-              <p>Only people you have already connected with using an invitation code. There are no stranger requests and no public feed.</p>
+              <h3 data-i18n="faq2Q">Who can send me letters?</h3>
+              <p data-i18n="faq2A">Only people you have already connected with using an invitation code. There are no stranger requests and no public feed.</p>
             </article>
 
             <article class="faq-item">
-              <h3>Can anyone else read my letters?</h3>
-              <p>Letters and photos are end-to-end encrypted. Only you and the person you write to can read them.</p>
+              <h3 data-i18n="faq3Q">Can anyone else read my letters?</h3>
+              <p data-i18n="faq3A">Letters and photos are end-to-end encrypted. Only you and the person you write to can read them.</p>
             </article>
 
             <article class="faq-item">
-              <h3>What is scheduled delivery?</h3>
-              <p>You pick a date and time, such as a birthday, and the letter arrives then. Members get scheduled delivery free. Without a membership, each scheduled letter uses one Scheduled Time, which you buy with coins.</p>
+              <h3 data-i18n="faq4Q">What is scheduled delivery?</h3>
+              <p data-i18n="faq4A">You pick a date and time, such as a birthday, and the letter arrives then. Members get scheduled delivery free. Without a membership, each scheduled letter uses one Scheduled Time, which you buy with coins.</p>
             </article>
 
             <article class="faq-item">
-              <h3>Where is it available?</h3>
-              <p>In 174 countries and regions, not including mainland China. It is for iOS 17 or later, and the age rating is 17+.</p>
+              <h3 data-i18n="faq5Q">Where is it available?</h3>
+              <p data-i18n="faq5A">In 174 countries and regions, not including mainland China. It is for iOS 17 or later, and the age rating is 17+.</p>
             </article>
 
             <article class="faq-item">
-              <h3>What does membership include?</h3>
-              <p>While it is active, stamps, letter paper, decorations, and scheduled delivery are free to use. Eligible new members get a first-month offer. It renews automatically until you cancel in your App Store account settings.</p>
+              <h3 data-i18n="faq6Q">What does membership include?</h3>
+              <p data-i18n="faq6A">While it is active, stamps, letter paper, decorations, and scheduled delivery are free to use. Eligible new members get a first-month offer. It renews automatically until you cancel in your App Store account settings.</p>
             </article>
           </div>
         </div>
@@ -240,20 +235,23 @@
       <div class="container">
         <div class="footer-top">
           <div class="footer-identity">
-            <span class="footer-brand">Detour Post: Letters Gone Slow</span>
-            <span class="footer-contact">Support &amp; contact: <a href="mailto:detourpost@aivolo.studio">detourpost@aivolo.studio</a></span>
+            <span class="footer-brand" data-i18n="footerBrand">Detour Post: Letters Gone Slow</span>
+            <span class="footer-contact">
+              <span data-i18n="footerSupportPrefix">Support &amp; contact:</span>
+              <a href="mailto:detourpost@aivolo.studio">detourpost@aivolo.studio</a>
+            </span>
           </div>
 
           <nav class="footer-primary-links" aria-label="Primary legal links">
-            <a href="privacy-en.html">Privacy Policy</a>
-            <a href="terms-en.html">Terms of Service</a>
-            <a href="support-en.html">Support</a>
-            <a class="footer-legal-all-btn" href="legal.html">All legal documents</a>
+            <a href="privacy-en.html" data-doc-type="privacy" data-i18n="footerPrivacy">Privacy Policy</a>
+            <a href="terms-en.html" data-doc-type="terms" data-i18n="footerTerms">Terms of Service</a>
+            <a href="support-en.html" data-doc-type="support" data-i18n="footerSupport">Support</a>
+            <a class="footer-legal-all-btn" href="legal.html" data-i18n="footerAllLegal">All legal documents</a>
           </nav>
         </div>
 
         <div class="footer-locales" aria-label="Legal documents by language">
-          <p class="footer-locales-title">Legal &amp; Support in 12 Languages</p>
+          <p class="footer-locales-title" data-i18n="footerLocalesTitle">Legal &amp; Support in 12 Languages</p>
           <div class="footer-locale-grid">
             <div class="footer-locale-item">
               <span class="footer-locale-name">English (en)</span>
@@ -308,27 +306,12 @@
 
         <div class="footer-bottom">
           <span>© 2026 Yong Wang. All rights reserved.</span>
-          <span><a href="legal.html">All legal documents</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+          <span><a href="legal.html" data-i18n="footerAllLegal">All legal documents</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
         </div>
       </div>
     </footer>
   </div>
 
-  <script>
-    (function () {
-      var menu = document.getElementById('lang-menu');
-      if (!menu) return;
-      document.addEventListener('click', function (e) {
-        if (menu.open && !menu.contains(e.target)) {
-          menu.open = false;
-        }
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && menu.open) {
-          menu.open = false;
-        }
-      });
-    })();
-  </script>
+  <script src="landing-i18n.js"></script>
 </body>
 </html>
