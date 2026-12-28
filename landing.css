@@ -374,7 +374,7 @@ button:focus-visible {
   gap: 12px;
 }
 
-/* Non-interactive App Store badge matching WaxSealButtonStyle (no href / no fake link) */
+/* Interactive App Store download button matching WaxSealButtonStyle */
 .coming-soon-badge {
   display: inline-flex;
   align-items: center;
@@ -389,9 +389,32 @@ button:focus-visible {
   font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.005em;
+  text-decoration: none;
   box-shadow: 0 3px 0 rgba(31, 46, 48, 0.14);
-  cursor: default;
+  cursor: pointer;
   user-select: none;
+  transition: background-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.coming-soon-badge:hover {
+  background: #7A1E25;
+  color: var(--warm-paper);
+  box-shadow: 0 4px 10px rgba(31, 46, 48, 0.18), 0 2px 0 rgba(31, 46, 48, 0.16);
+  transform: translateY(-1px);
+}
+
+.coming-soon-badge:active {
+  background: #68191F;
+  color: var(--warm-paper);
+  box-shadow: 0 1px 0 rgba(31, 46, 48, 0.18);
+  transform: translateY(1px);
+}
+
+.coming-soon-badge:focus-visible {
+  color: var(--warm-paper);
+  outline: 2px solid var(--postal-sea);
+  outline-offset: 3px;
+  border-radius: 14px;
 }
 
 .coming-soon-badge svg {
