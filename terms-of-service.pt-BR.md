@@ -8,9 +8,9 @@
 
 ## 1. Escopo destes Termos
 
-O Detour Post é operado por Yong Wang como pessoa física. Nestes Termos, “nós” se refere a Yong Wang. O uso do Aplicativo está sujeito a estes Termos. A [Política de Privacidade](privacy-pt-BR.html) explica como os dados pessoais são tratados.
+O Detour Post é operado pelo DetourPost. Nestes Termos, “nós” se refere a DetourPost. O uso do Aplicativo está sujeito a estes Termos. A [Política de Privacidade](privacy-pt-BR.html) explica como os dados pessoais são tratados.
 
-O Aplicativo é distribuído pela App Store da Apple. O Contrato de Licença de Usuário Final padrão da Apple também pode se aplicar ao uso do Aplicativo; o escopo é definido pelo próprio contrato. Estes Termos descrevem o serviço de correspondência e entrega, as contas, os itens virtuais e a assinatura oferecidos por Yong Wang. Cada documento produz os efeitos previstos em seus próprios termos e na legislação aplicável.
+O Aplicativo é distribuído pela App Store da Apple. O Contrato de Licença de Usuário Final padrão da Apple também pode se aplicar ao uso do Aplicativo; o escopo é definido pelo próprio contrato. Estes Termos descrevem o serviço de correspondência e entrega, as contas, os itens virtuais e a assinatura oferecidos pelo DetourPost. Cada documento produz os efeitos previstos em seus próprios termos e na legislação aplicável.
 
 Se você não concordar com qualquer parte destes Termos, não use o Aplicativo.
 
@@ -40,7 +40,7 @@ Uma conta é estritamente para uso pessoal do indivíduo registrado. A venda, o 
 
 ## 4. Seu conteúdo e seus direitos
 
-Você mantém os direitos que possui sobre os textos e as fotos que cria ou envia ao Aplicativo. Não reivindicamos a propriedade do seu conteúdo. Para prestar os serviços que você escolher, você autoriza Yong Wang a tratar seu conteúdo somente na medida necessária para armazenamento criptografado, transmissão e entrega, para o backup que você optar por ativar e para as funções necessárias do serviço. Essa autorização não permite exibição pública, publicidade ou promoção, treinamento de modelos de IA nem qualquer uso alheio ao serviço.
+Você mantém os direitos que possui sobre os textos e as fotos que cria ou envia ao Aplicativo. Não reivindicamos a propriedade do seu conteúdo. Para prestar os serviços que você escolher, você autoriza DetourPost a tratar seu conteúdo somente na medida necessária para armazenamento criptografado, transmissão e entrega, para o backup que você optar por ativar e para as funções necessárias do serviço. Essa autorização não permite exibição pública, publicidade ou promoção, treinamento de modelos de IA nem qualquer uso alheio ao serviço.
 
 O texto das cartas e as fotos são criptografados de ponta a ponta no seu dispositivo antes da transmissão. Somente você e o destinatário que indicar possuem as chaves de descriptografia. Nossos servidores armazenam apenas conteúdo criptografado. O operador, a equipe de suporte e os sistemas automatizados não têm meios para descriptografá-lo. Consulte a [Política de Privacidade](privacy-pt-BR.html) para detalhes técnicos.
 
@@ -126,17 +126,17 @@ Problemas de rede, dispositivo, armazenamento ou sistema podem afetar a disponib
 
 ## 11. Propriedade Intelectual
 
-O software, as interfaces, os recursos visuais, os itens de papelaria, os selos, as decorações, os personagens, os veículos, as marcas e os textos e materiais próprios do Aplicativo (excluído o conteúdo dos usuários) pertencem a Yong Wang ou aos respectivos licenciantes. Estes Termos concedem a você uma autorização limitada, pessoal, não exclusiva e intransferível para usar o Aplicativo, sujeita à legislação aplicável; nenhum direito de propriedade intelectual é transferido.
+O software, as interfaces, os recursos visuais, os itens de papelaria, os selos, as decorações, os personagens, os veículos, as marcas e os textos e materiais próprios do Aplicativo (excluído o conteúdo dos usuários) pertencem a DetourPost ou aos respectivos licenciantes. Estes Termos concedem a você uma autorização limitada, pessoal, não exclusiva e intransferível para usar o Aplicativo, sujeita à legislação aplicável; nenhum direito de propriedade intelectual é transferido.
 
 O autor não transfere os direitos sobre o conteúdo da carta ao enviá-la, e o recebimento não altera a autoria. Você pode usar o conteúdo recebido nos limites dos direitos de seu autor e da legislação aplicável. Estes Termos não concedem a nós direitos sobre seu conteúdo além da autorização limitada descrita na seção 4.
 
-“Detour Post” e os logotipos associados são marcas de Yong Wang. Apple, App Store e MapKit são marcas da Apple Inc. O mapa-base e a busca de locais on-line usam serviços da Apple; o Aplicativo também usa um catálogo de cidades integrado para buscas, uma alternativa off-line limitada e rótulos no mapa. Consulte a Política de Privacidade para mais detalhes.
+“Detour Post” e os logotipos associados são marcas de DetourPost. Apple, App Store e MapKit são marcas da Apple Inc. O mapa-base e a busca de locais on-line usam serviços da Apple; o Aplicativo também usa um catálogo de cidades integrado para buscas, uma alternativa off-line limitada e rótulos no mapa. Consulte a Política de Privacidade para mais detalhes.
 
 ## 12. Lei aplicável e solução de disputas
 
 Estes Termos não escolhem exclusivamente uma lei aplicável nem um tribunal. Eles não limitam os direitos obrigatórios de proteção ao consumidor que se aplicam a você. Qualquer disputa poderá ser apresentada a um tribunal ou outro órgão competente nos termos da legislação aplicável.
 
-Você pode entrar em contato com Yong Wang sobre uma disputa pelo e-mail detourpost@aivolo.studio. Se ele tomar conhecimento da sua mensagem, fará esforços razoáveis para analisá-la e responder quando apropriado. Não há prazo específico de resposta prometido.
+Você pode entrar em contato com DetourPost sobre uma disputa pelo e-mail detourpost@aivolo.studio. Se o DetourPost tomar conhecimento da sua mensagem, fará esforços razoáveis para analisá-la e responder quando apropriado. Não há prazo específico de resposta prometido.
 
 ## 13. Alterações nestes Termos
 
@@ -144,7 +144,7 @@ Podemos atualizar estes Termos. O texto vigente e a data de atualização estar�
 
 ## 14. Entre em contato conosco
 
-- **Operador:** Yong Wang, pessoa física
+- **Operador:** DetourPost
 - **E-mail:** detourpost@aivolo.studio
 
-Você pode entrar em contato com Yong Wang para dúvidas ou reclamações. Não há prazo específico de resposta prometido. Para questões de dados pessoais, consulte a [Política de Privacidade](privacy-pt-BR.html). Para problemas de segurança, use a função de denúncia do Aplicativo.
+Você pode entrar em contato com DetourPost para dúvidas ou reclamações. Não há prazo específico de resposta prometido. Para questões de dados pessoais, consulte a [Política de Privacidade](privacy-pt-BR.html). Para problemas de segurança, use a função de denúncia do Aplicativo.

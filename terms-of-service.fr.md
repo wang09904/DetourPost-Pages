@@ -8,9 +8,9 @@
 
 ## 1. Portée des présentes Conditions
 
-Detour Post est exploité par Yong Wang, à titre individuel. Dans les présentes Conditions, « nous » désigne Yong Wang. L’utilisation de l’Application est soumise aux présentes Conditions. La [Politique de confidentialité](privacy-fr.html) explique comment les données personnelles sont traitées.
+Detour Post est exploité par DetourPost. Dans les présentes Conditions, « nous » désigne DetourPost. L’utilisation de l’Application est soumise aux présentes Conditions. La [Politique de confidentialité](privacy-fr.html) explique comment les données personnelles sont traitées.
 
-L’Application est distribuée par l’Apple App Store. Le contrat de licence utilisateur final standard d’Apple peut également s’appliquer à votre utilisation de l’Application ; son champ d’application est défini par ce contrat. Les présentes Conditions décrivent le service de correspondance et de livraison, les comptes, les articles virtuels et les abonnements proposés par Yong Wang. Chaque document produit les effets prévus par ses propres dispositions et par le droit applicable.
+L’Application est distribuée par l’Apple App Store. Le contrat de licence utilisateur final standard d’Apple peut également s’appliquer à votre utilisation de l’Application ; son champ d’application est défini par ce contrat. Les présentes Conditions décrivent le service de correspondance et de livraison, les comptes, les articles virtuels et les abonnements proposés par DetourPost. Chaque document produit les effets prévus par ses propres dispositions et par le droit applicable.
 
 Si vous n’acceptez pas une partie de ces Conditions, veuillez ne pas utiliser l’Application.
 
@@ -40,7 +40,7 @@ Un compte est strictement destiné à l’usage personnel de la personne enregis
 
 ## 4. Vos contenus et vos droits
 
-Les droits que vous détenez sur les textes et photos que vous créez ou téléversez dans l’Application restent les vôtres. Nous n’en revendiquons pas la propriété. Pour fournir les services que vous choisissez, vous autorisez Yong Wang à traiter votre contenu uniquement dans la mesure nécessaire au stockage chiffré, à la transmission et à la livraison, à la sauvegarde que vous choisissez d’activer et aux fonctions nécessaires du service. Cette autorisation ne couvre ni l’affichage public, ni la publicité ou la promotion, ni l’entraînement de modèles d’IA, ni toute autre utilisation sans lien avec le service.
+Les droits que vous détenez sur les textes et photos que vous créez ou téléversez dans l’Application restent les vôtres. Nous n’en revendiquons pas la propriété. Pour fournir les services que vous choisissez, vous autorisez DetourPost à traiter votre contenu uniquement dans la mesure nécessaire au stockage chiffré, à la transmission et à la livraison, à la sauvegarde que vous choisissez d’activer et aux fonctions nécessaires du service. Cette autorisation ne couvre ni l’affichage public, ni la publicité ou la promotion, ni l’entraînement de modèles d’IA, ni toute autre utilisation sans lien avec le service.
 
 Le texte des lettres et les photos sont chiffrés de bout en bout sur votre appareil avant leur transmission. Les clés de déchiffrement sont détenues uniquement par vous et le destinataire que vous avez désigné. Nos serveurs ne conservent que du texte chiffré. Les opérateurs, le service client et les systèmes automatisés ne disposent d’aucun moyen de déchiffrement. Pour plus de détails, consultez la [Politique de confidentialité](privacy-fr.html).
 
@@ -126,17 +126,17 @@ Des problèmes de réseau, d’appareil, de stockage ou de système peuvent affe
 
 ## 11. Propriété intellectuelle
 
-Les logiciels, interfaces, éléments visuels, papiers à lettres, timbres, décorations, personnages, véhicules, marques et textes et matériaux fournis dans l’Application (à l’exclusion du contenu des utilisateurs) appartiennent à Yong Wang ou aux licenciants concernés. Les présentes Conditions vous accordent une autorisation limitée, personnelle, non exclusive et non transférable d’utiliser l’Application, sous réserve du droit applicable ; elles ne transfèrent aucun droit de propriété intellectuelle.
+Les logiciels, interfaces, éléments visuels, papiers à lettres, timbres, décorations, personnages, véhicules, marques et textes et matériaux fournis dans l’Application (à l’exclusion du contenu des utilisateurs) appartiennent à DetourPost ou aux licenciants concernés. Les présentes Conditions vous accordent une autorisation limitée, personnelle, non exclusive et non transférable d’utiliser l’Application, sous réserve du droit applicable ; elles ne transfèrent aucun droit de propriété intellectuelle.
 
 L’auteur d’une lettre ne cède pas ses droits sur son contenu en l’envoyant, et la réception ne change pas l’identité de son auteur. Vous pouvez utiliser le contenu reçu dans les limites des droits de son auteur et du droit applicable. Les présentes Conditions ne nous accordent pas de droits sur votre contenu au-delà de l’autorisation limitée décrite à la section 4.
 
-« Detour Post » et ses logos sont des marques de Yong Wang. Apple, App Store et MapKit sont des marques d’Apple Inc. Le fond de carte et la recherche de lieux en ligne utilisent des services Apple ; l’Application utilise également un catalogue intégré pour les recherches et les libellés de villes sur la carte, avec des résultats de remplacement hors ligne limités. Consultez la Politique de confidentialité pour plus de détails.
+« Detour Post » et ses logos sont des marques de DetourPost. Apple, App Store et MapKit sont des marques d’Apple Inc. Le fond de carte et la recherche de lieux en ligne utilisent des services Apple ; l’Application utilise également un catalogue intégré pour les recherches et les libellés de villes sur la carte, avec des résultats de remplacement hors ligne limités. Consultez la Politique de confidentialité pour plus de détails.
 
 ## 12. Droit applicable et règlement des litiges
 
 Les présentes Conditions ne désignent aucun droit ni tribunal à titre exclusif. Elles ne limitent pas les droits impératifs de protection des consommateurs qui s’appliquent à vous. Tout litige peut être porté devant un tribunal ou un autre organisme compétent conformément au droit applicable.
 
-Vous pouvez contacter Yong Wang au sujet d’un litige à l’adresse detourpost@aivolo.studio. S’il prend connaissance de votre message, il fera des efforts raisonnables pour l’examiner et répondre le cas échéant. Aucun délai précis de réponse n’est promis.
+Vous pouvez contacter DetourPost au sujet d’un litige à l’adresse detourpost@aivolo.studio. S’il prend connaissance de votre message, il fera des efforts raisonnables pour l’examiner et répondre le cas échéant. Aucun délai précis de réponse n’est promis.
 
 ## 13. Modifications de ces conditions
 
@@ -144,7 +144,7 @@ Nous pouvons mettre à jour les présentes Conditions. Le texte et la date de mi
 
 ## 14. Contactez-nous
 
-- **Exploitant :** Yong Wang, personne physique
+- **Exploitant :** DetourPost
 - **Adresse e-mail :** detourpost@aivolo.studio
 
-Vous pouvez contacter Yong Wang pour toute question ou réclamation. Aucun délai précis de réponse n’est promis. Pour les questions relatives aux données personnelles, consultez la [Politique de confidentialité](privacy-fr.html). Pour les problèmes de sécurité, utilisez le signalement intégré à l’Application.
+Vous pouvez contacter DetourPost pour toute question ou réclamation. Aucun délai précis de réponse n’est promis. Pour les questions relatives aux données personnelles, consultez la [Politique de confidentialité](privacy-fr.html). Pour les problèmes de sécurité, utilisez le signalement intégré à l’Application.

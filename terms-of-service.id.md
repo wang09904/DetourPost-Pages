@@ -8,9 +8,9 @@
 
 ## 1. Cakupan Ketentuan
 
-Detour Post dioperasikan oleh Yong Wang sebagai individu. Dalam Ketentuan ini, “kami” berarti Yong Wang. Penggunaan Aplikasi tunduk pada Ketentuan ini. [Kebijakan Privasi](privacy-id.html) menjelaskan cara informasi pribadi diproses.
+Detour Post dioperasikan oleh DetourPost. Dalam Ketentuan ini, “kami” berarti DetourPost. Penggunaan Aplikasi tunduk pada Ketentuan ini. [Kebijakan Privasi](privacy-id.html) menjelaskan cara informasi pribadi diproses.
 
-Aplikasi didistribusikan melalui Apple App Store. Perjanjian Lisensi Pengguna Akhir Standar Apple juga dapat berlaku untuk penggunaan Aplikasi; cakupannya ditentukan oleh perjanjian tersebut. Ketentuan ini menjelaskan layanan surat dan pengiriman, akun, barang virtual, dan keanggotaan yang disediakan Yong Wang. Setiap dokumen memiliki akibat sebagaimana diatur dalam ketentuannya dan hukum yang berlaku.
+Aplikasi didistribusikan melalui Apple App Store. Perjanjian Lisensi Pengguna Akhir Standar Apple juga dapat berlaku untuk penggunaan Aplikasi; cakupannya ditentukan oleh perjanjian tersebut. Ketentuan ini menjelaskan layanan surat dan pengiriman, akun, barang virtual, dan keanggotaan yang disediakan DetourPost. Setiap dokumen memiliki akibat sebagaimana diatur dalam ketentuannya dan hukum yang berlaku.
 
 Jika Anda tidak menyetujui bagian mana pun dari Ketentuan ini, jangan gunakan Aplikasi.
 
@@ -40,7 +40,7 @@ Sebuah akun hanya untuk penggunaan pribadi oleh individu yang terdaftar. Penjual
 
 ## 4. Konten dan Hak Anda
 
-Hak yang Anda miliki atas teks dan foto yang dibuat atau diunggah ke Aplikasi tetap menjadi milik Anda. Kami tidak mengklaim kepemilikannya. Untuk menyediakan layanan yang Anda pilih, Anda memberi izin kepada Yong Wang untuk memproses konten hanya sejauh diperlukan untuk penyimpanan terenkripsi, pengiriman dan penerusan, pencadangan yang Anda pilih untuk diaktifkan, serta fungsi layanan yang diperlukan. Izin ini tidak mencakup penayangan publik, iklan atau promosi, pelatihan model AI, atau penggunaan lain yang tidak terkait dengan layanan.
+Hak yang Anda miliki atas teks dan foto yang dibuat atau diunggah ke Aplikasi tetap menjadi milik Anda. Kami tidak mengklaim kepemilikannya. Untuk menyediakan layanan yang Anda pilih, Anda memberi izin kepada DetourPost untuk memproses konten hanya sejauh diperlukan untuk penyimpanan terenkripsi, pengiriman dan penerusan, pencadangan yang Anda pilih untuk diaktifkan, serta fungsi layanan yang diperlukan. Izin ini tidak mencakup penayangan publik, iklan atau promosi, pelatihan model AI, atau penggunaan lain yang tidak terkait dengan layanan.
 
 Teks surat dan foto dienkripsi secara end-to-end di perangkat Anda sebelum dikirim. Hanya Anda dan penerima yang Anda tentukan yang memegang kunci dekripsi. Server kami hanya menyimpan ciphertext. Operator, staf dukungan, dan sistem otomatis tidak dapat mendekripsinya. Lihat [Kebijakan Privasi](privacy-id.html) untuk rincian teknis.
 
@@ -126,17 +126,17 @@ Masalah jaringan, perangkat, penyimpanan, atau sistem dapat memengaruhi ketersed
 
 ## 11. Kekayaan Intelektual
 
-Perangkat lunak, antarmuka, aset visual, alat tulis, prangko, dekorasi, karakter, kendaraan, merek dagang, serta teks dan materi milik Aplikasi (tidak termasuk konten pengguna) adalah milik Yong Wang atau pemberi lisensi terkait. Ketentuan ini memberi Anda izin terbatas, pribadi, non-eksklusif, dan tidak dapat dipindahtangankan untuk menggunakan Aplikasi, sesuai hukum yang berlaku; tidak ada hak kekayaan intelektual yang dialihkan.
+Perangkat lunak, antarmuka, aset visual, alat tulis, prangko, dekorasi, karakter, kendaraan, merek dagang, serta teks dan materi milik Aplikasi (tidak termasuk konten pengguna) adalah milik DetourPost atau pemberi lisensi terkait. Ketentuan ini memberi Anda izin terbatas, pribadi, non-eksklusif, dan tidak dapat dipindahtangankan untuk menggunakan Aplikasi, sesuai hukum yang berlaku; tidak ada hak kekayaan intelektual yang dialihkan.
 
 Pengirim surat tidak mengalihkan hak atas isi surat dengan mengirimkannya, dan penerimaan surat tidak mengubah siapa penulisnya. Anda dapat menggunakan konten yang diterima sesuai hak penulis dan hukum yang berlaku. Ketentuan ini tidak memberi kami hak atas konten Anda di luar izin terbatas yang dijelaskan pada Bagian 4.
 
-“Detour Post” dan logo terkait adalah merek dagang Yong Wang. Apple, App Store, dan MapKit adalah merek dagang Apple Inc. Peta dasar dan pencarian tempat daring menggunakan layanan Apple; Aplikasi juga menggunakan katalog kota bawaan untuk pencarian, pengganti offline terbatas, dan label peta. Lihat Kebijakan Privasi untuk detailnya.
+“Detour Post” dan logo terkait adalah merek dagang DetourPost. Apple, App Store, dan MapKit adalah merek dagang Apple Inc. Peta dasar dan pencarian tempat daring menggunakan layanan Apple; Aplikasi juga menggunakan katalog kota bawaan untuk pencarian, pengganti offline terbatas, dan label peta. Lihat Kebijakan Privasi untuk detailnya.
 
 ## 12. Hukum yang Berlaku dan Penyelesaian Sengketa
 
 Ketentuan ini tidak menetapkan hukum atau pengadilan yang berlaku secara eksklusif. Ketentuan ini tidak membatasi hak perlindungan konsumen wajib yang berlaku bagi Anda. Sengketa dapat diajukan ke pengadilan atau badan berwenang lainnya sesuai hukum yang berlaku.
 
-Anda dapat menghubungi Yong Wang mengenai sengketa melalui detourpost@aivolo.studio. Jika ia mengetahui pesan Anda, ia akan berupaya secara wajar untuk meninjaunya dan menjawab bila sesuai. Tidak ada tenggat jawaban tertentu yang dijanjikan.
+Anda dapat menghubungi DetourPost mengenai sengketa melalui detourpost@aivolo.studio. Jika ia mengetahui pesan Anda, ia akan berupaya secara wajar untuk meninjaunya dan menjawab bila sesuai. Tidak ada tenggat jawaban tertentu yang dijanjikan.
 
 ## 13. Perubahan Ketentuan Ini
 
@@ -144,7 +144,7 @@ Kami dapat memperbarui Ketentuan ini. Teks dan tanggal pembaruan yang berlaku ak
 
 ## 14. Hubungi Kami
 
-- **Operator:** Yong Wang, individu
+- **Operator:** DetourPost
 - **Email:** detourpost@aivolo.studio
 
-Anda dapat menghubungi Yong Wang untuk pertanyaan atau keluhan. Tidak ada jangka waktu balasan tertentu yang dijanjikan. Untuk pertanyaan tentang data pribadi, lihat [Kebijakan Privasi](privacy-id.html). Untuk masalah keselamatan, gunakan fitur laporan di Aplikasi.
+Anda dapat menghubungi DetourPost untuk pertanyaan atau keluhan. Tidak ada jangka waktu balasan tertentu yang dijanjikan. Untuk pertanyaan tentang data pribadi, lihat [Kebijakan Privasi](privacy-id.html). Untuk masalah keselamatan, gunakan fitur laporan di Aplikasi.

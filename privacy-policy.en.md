@@ -6,7 +6,7 @@
 
 ## 1. Introduction
 
-Detour Post is operated by Yong Wang, an individual. In this Policy, “we” means Yong Wang, who decides how personal information is handled for the service.
+Detour Post is operated by DetourPost. In this Policy, “we” means DetourPost, which decides how personal information is handled for the service.
 
 This Privacy Policy explains what information we collect, why we process it, how it is handled and stored, retention periods, and how you can exercise your privacy rights.
 
@@ -156,7 +156,7 @@ To submit a privacy request, email detourpost@aivolo.studio. Response timing dep
 
 ## 10. Minors
 
-The App is intended for users who are at least 17 years old. If you believe someone may have registered under the age of 17, contact detourpost@aivolo.studio. If Yong Wang becomes aware of the concern, he will make reasonable efforts to review it and take steps required by applicable law. No fixed review or response time is promised.
+The App is intended for users who are at least 17 years old. If you believe someone may have registered under the age of 17, contact detourpost@aivolo.studio. If DetourPost becomes aware of the concern, it will make reasonable efforts to review it and take steps required by applicable law. No fixed review or response time is promised.
 
 ## 11. Security Measures
 
@@ -176,8 +176,8 @@ We may update this Privacy Policy. The current text and update date will appear 
 
 ## 13. Contact Us & Complaints
 
-- **Operator:** Yong Wang, an individual
+- **Operator:** DetourPost
 
 - **Email:** detourpost@aivolo.studio
 
-For questions or complaints, you may email Yong Wang at detourpost@aivolo.studio. Response times are not guaranteed. You may also lodge a complaint with a supervisory authority that has jurisdiction over your matter.
+For questions or complaints, you may email DetourPost at detourpost@aivolo.studio. Response times are not guaranteed. You may also lodge a complaint with a supervisory authority that has jurisdiction over your matter.
