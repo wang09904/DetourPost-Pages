@@ -6,7 +6,7 @@
 
 ## 1. Einführung
 
-Detour Post wird von Yong Wang als Einzelperson betrieben. Yong Wang bestimmt als Verantwortlicher, wie personenbezogene Daten für den Dienst verarbeitet werden.
+Detour Post wird von DetourPost betrieben. DetourPost bestimmt als Verantwortlicher, wie personenbezogene Daten für den Dienst verarbeitet werden.
 
 In dieser Datenschutzrichtlinie wird erklärt, welche Informationen wir sammeln, warum wir sie verarbeiten, wie sie gehandhabt und gespeichert werden, welche Aufbewahrungsfristen es gibt und wie Sie Ihre Datenschutzrechte ausüben können.
 
@@ -158,7 +158,7 @@ Wir bearbeiten Anfragen nach Maßgabe des anwendbaren Rechts. Die Bearbeitungsda
 
 Die App richtet sich an Personen, die mindestens 17 Jahre alt sind. Bei der Registrierung prüft die App auf Ihrem Gerät anhand Ihres Geburtsmonats und -jahrs, ob Sie mindestens 17 Jahre alt sind. Der Geburtsmonat und das Geburtsjahr bleiben in den App-Daten auf Ihrem Gerät und werden nicht an unsere Server gesendet oder dort gespeichert.
 
-Wenn Sie vermuten, dass sich jemand unter 17 Jahren registriert haben könnte, schreiben Sie an detourpost@aivolo.studio. Wenn Yong Wang davon Kenntnis erhält, wird er sich in angemessenem Umfang bemühen, den Hinweis zu prüfen und die nach anwendbarem Recht erforderlichen Schritte zu ergreifen. Eine feste Prüf- oder Antwortfrist wird nicht zugesagt. Erziehungsberechtigte können sich ebenfalls an diese Adresse wenden.
+Wenn Sie vermuten, dass sich jemand unter 17 Jahren registriert haben könnte, schreiben Sie an detourpost@aivolo.studio. Wenn DetourPost davon Kenntnis erhält, wird es sich in angemessenem Umfang bemühen, den Hinweis zu prüfen und die nach anwendbarem Recht erforderlichen Schritte zu ergreifen. Eine feste Prüf- oder Antwortfrist wird nicht zugesagt. Erziehungsberechtigte können sich ebenfalls an diese Adresse wenden.
 
 ## 11. Sicherheitsmaßnahmen
 
@@ -178,8 +178,8 @@ Wir können diese Datenschutzerklärung aktualisieren. Der aktuelle Text und das
 
 ## 13. Kontaktieren Sie uns und Beschwerden
 
-- **Betreiber:** Yong Wang
+- **Betreiber:** DetourPost
 
 - **E-Mail:** detourpost@aivolo.studio
 
-Bei Fragen oder Beschwerden schreiben Sie an detourpost@aivolo.studio. Wenn Yong Wang von Ihrer Nachricht Kenntnis erhält, bemüht er sich in angemessenem Umfang um eine Prüfung und gegebenenfalls eine Antwort. Eine bestimmte Antwortfrist wird nicht zugesagt. Sie können sich auch an eine für Ihre Angelegenheit zuständige Datenschutzaufsichtsbehörde wenden.
+Bei Fragen oder Beschwerden schreiben Sie an detourpost@aivolo.studio. Wenn DetourPost von Ihrer Nachricht Kenntnis erhält, bemüht es sich in angemessenem Umfang um eine Prüfung und gegebenenfalls eine Antwort. Eine bestimmte Antwortfrist wird nicht zugesagt. Sie können sich auch an eine für Ihre Angelegenheit zuständige Datenschutzaufsichtsbehörde wenden.

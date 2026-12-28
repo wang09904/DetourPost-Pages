@@ -6,7 +6,7 @@
 
 ## 1. Pendahuluan
 
-Detour Post dioperasikan oleh Yong Wang sebagai individu. Dalam Kebijakan Privasi ini, “kami” merujuk pada Yong Wang, yang menentukan cara data pribadi diproses untuk layanan ini.
+Detour Post dioperasikan oleh DetourPost. Dalam Kebijakan Privasi ini, “kami” merujuk pada DetourPost, yang menentukan cara data pribadi diproses untuk layanan ini.
 
 Kebijakan Privasi ini menjelaskan informasi apa yang kami kumpulkan, alasan kami memprosesnya, cara penanganan dan penyimpanannya, periode penyimpanannya, dan cara Anda menggunakan hak privasi Anda.
 
@@ -158,7 +158,7 @@ Kami akan menangani permintaan sesuai hukum yang berlaku. Waktu penanganan berga
 
 Aplikasi ditujukan bagi orang yang berusia sekurang-kurangnya 17 tahun. Saat pendaftaran, aplikasi memeriksa pada perangkat Anda apakah bulan dan tahun lahir yang Anda masukkan menunjukkan usia sekurang-kurangnya 17 tahun. Bulan dan tahun lahir disimpan dalam data aplikasi di perangkat Anda dan tidak dikirim ke atau disimpan di server kami.
 
-Jika Anda yakin seseorang yang berusia di bawah 17 tahun mungkin telah mendaftar, hubungi detourpost@aivolo.studio. Jika Yong Wang mengetahui hal tersebut, ia akan berupaya secara wajar untuk meninjaunya dan mengambil langkah yang diwajibkan hukum. Tidak ada batas waktu peninjauan atau balasan tertentu yang dijanjikan. Wali juga dapat menghubungi alamat tersebut.
+Jika Anda yakin seseorang yang berusia di bawah 17 tahun mungkin telah mendaftar, hubungi detourpost@aivolo.studio. Jika DetourPost mengetahui hal tersebut, ia akan berupaya secara wajar untuk meninjaunya dan mengambil langkah yang diwajibkan hukum. Tidak ada batas waktu peninjauan atau balasan tertentu yang dijanjikan. Wali juga dapat menghubungi alamat tersebut.
 
 ## 11. Tindakan Keamanan
 
@@ -178,8 +178,8 @@ Kebijakan ini dapat diperbarui. Teks terkini dan tanggal pembaruan akan ditampil
 
 ## 13. Hubungi Kami & Pengaduan
 
-- **Operator:** Yong Wang
+- **Operator:** DetourPost
 
 - **Email:** detourpost@aivolo.studio
 
-Untuk pertanyaan atau keluhan, hubungi detourpost@aivolo.studio. Jika Yong Wang mengetahui pesan Anda, ia akan berupaya secara wajar untuk meninjaunya dan membalas bila sesuai. Tidak ada tenggat balasan tertentu yang dijanjikan. Anda juga dapat mengajukan keluhan kepada otoritas pengawas yang berwenang atas persoalan Anda.
+Untuk pertanyaan atau keluhan, hubungi detourpost@aivolo.studio. Jika DetourPost mengetahui pesan Anda, ia akan berupaya secara wajar untuk meninjaunya dan membalas bila sesuai. Tidak ada tenggat balasan tertentu yang dijanjikan. Anda juga dapat mengajukan keluhan kepada otoritas pengawas yang berwenang atas persoalan Anda.

@@ -8,9 +8,9 @@
 
 ## 1. Alcance de estas Condiciones
 
-Detour Post es operada por Yong Wang a título individual. En estas Condiciones, «nosotros» se refiere a Yong Wang. El uso de la Aplicación se rige por estas Condiciones. La [Política de privacidad](privacy-es.html) explica cómo se tratan los datos personales.
+Detour Post es operada por DetourPost. En estas Condiciones, «nosotros» se refiere a DetourPost. El uso de la Aplicación se rige por estas Condiciones. La [Política de privacidad](privacy-es.html) explica cómo se tratan los datos personales.
 
-La Aplicación se distribuye a través de Apple App Store. El Acuerdo de licencia de usuario final estándar de Apple también puede aplicarse al uso de la Aplicación; su alcance se determina por el propio acuerdo. Estas Condiciones describen el servicio de correspondencia y entrega, las cuentas, los artículos virtuales y las membresías que ofrece Yong Wang. El efecto de cada documento se determina conforme a sus términos y a la legislación aplicable.
+La Aplicación se distribuye a través de Apple App Store. El Acuerdo de licencia de usuario final estándar de Apple también puede aplicarse al uso de la Aplicación; su alcance se determina por el propio acuerdo. Estas Condiciones describen el servicio de correspondencia y entrega, las cuentas, los artículos virtuales y las membresías que ofrece DetourPost. El efecto de cada documento se determina conforme a sus términos y a la legislación aplicable.
 
 Si no estás de acuerdo con alguna parte de estas Condiciones, no utilices la Aplicación.
 
@@ -40,7 +40,7 @@ Una cuenta es estrictamente para uso personal del individuo registrado. Está pr
 
 ## 4. Tu contenido y tus derechos
 
-Conservas los derechos que tengas sobre los textos y las fotos que crees o subas a la Aplicación. No reclamamos su propiedad. Para prestar los servicios que elijas, autorizas a Yong Wang a tratar tu contenido solo en la medida necesaria para almacenarlo cifrado, transmitirlo y entregarlo, realizar la copia de seguridad que decidas activar y ofrecer las funciones necesarias del servicio. Esta autorización no permite mostrarlo públicamente, usarlo para publicidad o promoción, entrenar modelos de IA ni darle otros usos ajenos al servicio.
+Conservas los derechos que tengas sobre los textos y las fotos que crees o subas a la Aplicación. No reclamamos su propiedad. Para prestar los servicios que elijas, autorizas a DetourPost a tratar tu contenido solo en la medida necesaria para almacenarlo cifrado, transmitirlo y entregarlo, realizar la copia de seguridad que decidas activar y ofrecer las funciones necesarias del servicio. Esta autorización no permite mostrarlo públicamente, usarlo para publicidad o promoción, entrenar modelos de IA ni darle otros usos ajenos al servicio.
 
 El texto de las cartas y las fotos se cifran de extremo a extremo en tu dispositivo antes de transmitirse. Solo tú y el destinatario que designas tienen las claves de descifrado. Nuestros servidores solo almacenan contenido cifrado. El operador, el personal de atención al cliente y los sistemas automatizados no pueden descifrarlo. Para más información técnica, consulta la [Política de privacidad](privacy-es.html).
 
@@ -54,7 +54,7 @@ Al utilizar la Aplicación, no puedes:
 
 2. Enviar spam, anuncios no solicitados, contenido fraudulento o enlaces promocionales;
 
-3. Hacerte pasar por otra persona o entidad, incluido Yong Wang;
+3. Hacerte pasar por otra persona o entidad, incluido DetourPost;
 
 4. Transmitir contenido prohibido por las leyes aplicables, incluido material de abuso sexual infantil, contenido violento o contenido que viole la privacidad de otros;
 
@@ -126,17 +126,17 @@ Los problemas de red, dispositivo, almacenamiento o sistema pueden afectar a la 
 
 ## 11. Propiedad intelectual
 
-El software, las interfaces, los recursos visuales, el papel de carta, los sellos, las decoraciones, los personajes, los vehículos, las marcas y los textos y materiales propios de la Aplicación (excluido el contenido de los usuarios) pertenecen a Yong Wang o a los licenciantes correspondientes. Estas Condiciones te conceden un permiso limitado, personal, no exclusivo e intransferible para usar la Aplicación, sujeto a la legislación aplicable; no transfieren derechos de propiedad intelectual.
+El software, las interfaces, los recursos visuales, el papel de carta, los sellos, las decoraciones, los personajes, los vehículos, las marcas y los textos y materiales propios de la Aplicación (excluido el contenido de los usuarios) pertenecen a DetourPost o a los licenciantes correspondientes. Estas Condiciones te conceden un permiso limitado, personal, no exclusivo e intransferible para usar la Aplicación, sujeto a la legislación aplicable; no transfieren derechos de propiedad intelectual.
 
 El autor de una carta no transfiere sus derechos sobre el contenido por enviarla, y recibirla no cambia quién la creó. Puedes usar el contenido recibido dentro de los derechos de su autor y de la legislación aplicable. Estas Condiciones no nos conceden más derechos sobre tu contenido que el permiso limitado descrito en la sección 4.
 
-“Detour Post” y sus logotipos son marcas de Yong Wang. Apple, App Store y MapKit son marcas de Apple Inc. El mapa base y la búsqueda de lugares en línea usan servicios de Apple; la Aplicación también usa un catálogo de ciudades integrado para buscar, ofrecer una alternativa sin conexión limitada y mostrar etiquetas en el mapa. Consulta la Política de privacidad para más información.
+“Detour Post” y sus logotipos son marcas de DetourPost. Apple, App Store y MapKit son marcas de Apple Inc. El mapa base y la búsqueda de lugares en línea usan servicios de Apple; la Aplicación también usa un catálogo de ciudades integrado para buscar, ofrecer una alternativa sin conexión limitada y mostrar etiquetas en el mapa. Consulta la Política de privacidad para más información.
 
 ## 12. Legislación aplicable y resolución de disputas
 
 Estas Condiciones no designan de forma exclusiva una ley aplicable ni un tribunal. No limitan los derechos imperativos de protección al consumidor que te correspondan. Las disputas podrán presentarse ante un tribunal u otro organismo competente conforme a la legislación aplicable.
 
-Puedes contactar con Yong Wang en detourpost@aivolo.studio para tratar una disputa. Si llega a tener conocimiento de tu mensaje, hará esfuerzos razonables por revisarlo y responder cuando corresponda. No se promete un plazo concreto de respuesta.
+Puedes contactar con DetourPost en detourpost@aivolo.studio para tratar una disputa. Si llega a tener conocimiento de tu mensaje, hará esfuerzos razonables por revisarlo y responder cuando corresponda. No se promete un plazo concreto de respuesta.
 
 ## 13. Cambios a estos términos
 
@@ -144,7 +144,7 @@ Podemos actualizar estas Condiciones. El texto vigente y la fecha de actualizaci
 
 ## 14. Contacta con nosotros
 
-- **Operador:** Yong Wang, persona física
+- **Operador:** DetourPost
 - **Correo:** detourpost@aivolo.studio
 
-Puedes contactar con Yong Wang para consultas o quejas. No se promete un plazo concreto de respuesta. Para cuestiones sobre datos personales, consulta la [Política de privacidad](privacy-es.html). Para problemas de seguridad, utiliza la función de denuncia de la Aplicación.
+Puedes contactar con DetourPost para consultas o quejas. No se promete un plazo concreto de respuesta. Para cuestiones sobre datos personales, consulta la [Política de privacidad](privacy-es.html). Para problemas de seguridad, utiliza la función de denuncia de la Aplicación.

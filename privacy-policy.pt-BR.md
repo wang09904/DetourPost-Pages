@@ -6,7 +6,7 @@
 
 ## 1. Introdução
 
-O Detour Post é operado por Yong Wang, uma pessoa física. Nesta política, “nós” se refere a Yong Wang, que determina como os dados pessoais são tratados para o serviço.
+O Detour Post é operado pelo DetourPost. Nesta política, “nós” se refere a DetourPost, que determina como os dados pessoais são tratados para o serviço.
 
 Esta Política de Privacidade explica quais informações coletamos, por que as processamos, como são tratadas e armazenadas, períodos de retenção e como você pode exercer seus direitos de privacidade.
 
@@ -158,7 +158,7 @@ Trataremos as solicitações de acordo com a legislação aplicável. O prazo de
 
 O app é destinado a pessoas com pelo menos 17 anos. No cadastro, o app verifica no seu dispositivo, com base no mês e ano de nascimento informados, se você tem pelo menos 17 anos. O mês e o ano ficam nos dados do app no seu dispositivo e não são enviados nem armazenados em nossos servidores.
 
-Se você acredita que alguém com menos de 17 anos pode ter se cadastrado, escreva para detourpost@aivolo.studio. Se Yong Wang tomar conhecimento do caso, fará esforços razoáveis para analisá-lo e tomar as medidas exigidas pela legislação aplicável. Não há prazo fixo de análise ou resposta prometido. Responsáveis legais também podem escrever para esse endereço.
+Se você acredita que alguém com menos de 17 anos pode ter se cadastrado, escreva para detourpost@aivolo.studio. Se DetourPost tomar conhecimento do caso, fará esforços razoáveis para analisá-lo e tomar as medidas exigidas pela legislação aplicável. Não há prazo fixo de análise ou resposta prometido. Responsáveis legais também podem escrever para esse endereço.
 
 ## 11. Medidas de segurança
 
@@ -178,8 +178,8 @@ Podemos atualizar esta Política. O texto atual e a data da atualização estar�
 
 ## 13. Contate-nos e reclamações
 
-- **Operador:** Yong Wang
+- **Operador:** DetourPost
 
 - **E-mail:** detourpost@aivolo.studio
 
-Para perguntas ou reclamações, escreva para detourpost@aivolo.studio. Se Yong Wang tomar conhecimento da mensagem, fará esforços razoáveis para analisá-la e responder quando apropriado. Não há prazo específico prometido. Você também pode apresentar uma reclamação à autoridade de proteção de dados competente para o seu caso.
+Para perguntas ou reclamações, escreva para detourpost@aivolo.studio. Se DetourPost tomar conhecimento da mensagem, fará esforços razoáveis para analisá-la e responder quando apropriado. Não há prazo específico prometido. Você também pode apresentar uma reclamação à autoridade de proteção de dados competente para o seu caso.

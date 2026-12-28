@@ -8,9 +8,9 @@
 
 ## 1. Geltungsbereich dieser Bedingungen
 
-Detour Post wird von Yong Wang als Einzelperson betrieben. In diesen Bedingungen bezeichnet „wir“ Yong Wang. Die Nutzung der App unterliegt diesen Bedingungen. Die [Datenschutzerklärung](privacy-de.html) erläutert, wie personenbezogene Daten verarbeitet werden.
+Detour Post wird von DetourPost betrieben. In diesen Bedingungen bezeichnet „wir“ DetourPost. Die Nutzung der App unterliegt diesen Bedingungen. Die [Datenschutzerklärung](privacy-de.html) erläutert, wie personenbezogene Daten verarbeitet werden.
 
-Die App wird über den Apple App Store vertrieben. Apples Standard-Endbenutzer-Lizenzvertrag kann ebenfalls für Ihre Nutzung der App gelten; sein Anwendungsbereich ergibt sich aus dem Vertrag selbst. Diese Bedingungen beschreiben den von Yong Wang angebotenen Brief- und Zustelldienst, Konten, virtuelle Artikel und Mitgliedschaften. Die Wirkung der beiden Dokumente richtet sich nach ihren jeweiligen Bestimmungen und dem anwendbaren Recht.
+Die App wird über den Apple App Store vertrieben. Apples Standard-Endbenutzer-Lizenzvertrag kann ebenfalls für Ihre Nutzung der App gelten; sein Anwendungsbereich ergibt sich aus dem Vertrag selbst. Diese Bedingungen beschreiben den von DetourPost angebotenen Brief- und Zustelldienst, Konten, virtuelle Artikel und Mitgliedschaften. Die Wirkung der beiden Dokumente richtet sich nach ihren jeweiligen Bestimmungen und dem anwendbaren Recht.
 
 Wenn Sie einem Teil dieser Bedingungen nicht zustimmen, nutzen Sie die App bitte nicht.
 
@@ -40,7 +40,7 @@ Ein Konto ist ausschließlich für die persönliche Nutzung durch die registrier
 
 ## 4. Ihre Inhalte und Ihre Rechte
 
-Die Rechte, die Sie an Texten und Fotos haben, die Sie in der App erstellen oder hochladen, verbleiben bei Ihnen. Wir beanspruchen kein Eigentum daran. Damit Yong Wang die von Ihnen gewählten Dienste bereitstellen kann, gestatten Sie ihm, Ihre Inhalte nur soweit zu verarbeiten, wie es für verschlüsselte Speicherung, Übertragung und Zustellung, eine von Ihnen aktivierte Sicherung und erforderliche Dienstfunktionen notwendig ist. Diese Erlaubnis umfasst weder eine öffentliche Anzeige noch Werbung, Promotion, KI-Training oder andere dienstfremde Nutzungen.
+Die Rechte, die Sie an Texten und Fotos haben, die Sie in der App erstellen oder hochladen, verbleiben bei Ihnen. Wir beanspruchen kein Eigentum daran. Damit DetourPost die von Ihnen gewählten Dienste bereitstellen kann, gestatten Sie ihm, Ihre Inhalte nur soweit zu verarbeiten, wie es für verschlüsselte Speicherung, Übertragung und Zustellung, eine von Ihnen aktivierte Sicherung und erforderliche Dienstfunktionen notwendig ist. Diese Erlaubnis umfasst weder eine öffentliche Anzeige noch Werbung, Promotion, KI-Training oder andere dienstfremde Nutzungen.
 
 Brieftexte und Fotos werden vor der Übertragung auf Ihrem Gerät Ende-zu-Ende verschlüsselt. Nur Sie und der von Ihnen bestimmte Empfänger verfügen über die Entschlüsselungsschlüssel. Unsere Server speichern nur verschlüsselte Inhalte. Betreiber, Kundendienst und automatisierte Systeme können diese Inhalte nicht entschlüsseln. Weitere Einzelheiten finden Sie in der [Datenschutzerklärung](privacy-de.html).
 
@@ -54,7 +54,7 @@ Bei der Nutzung der App dürfen Sie Folgendes nicht tun:
 
 2. Spam, unerwünschte Werbung, betrügerische Inhalte oder Werbelinks versenden;
 
-3. Sich als eine andere natürliche oder juristische Person ausgeben, auch als Yong Wang;
+3. Sich als eine andere natürliche oder juristische Person ausgeben, auch als DetourPost;
 
 4. Inhalte übermitteln, die nach geltendem Recht verboten sind, etwa Darstellungen sexuellen Missbrauchs von Kindern, gewalttätige Inhalte oder Inhalte, die die Privatsphäre anderer verletzen;
 
@@ -126,17 +126,17 @@ Netzwerk-, Geräte-, Speicher- oder Systemprobleme können die Verfügbarkeit de
 
 ## 11. Geistiges Eigentum
 
-Software, Benutzeroberflächen, visuelle Inhalte, Briefpapier, Briefmarken, Dekorationen, Figuren, Fahrzeuge, Marken sowie von der App bereitgestellte Texte und Materialien (ausgenommen Nutzerinhalte) gehören Yong Wang oder den jeweiligen Lizenzgebern. Diese Bedingungen gewähren Ihnen vorbehaltlich des anwendbaren Rechts eine begrenzte, persönliche, nicht ausschließliche und nicht übertragbare Erlaubnis zur Nutzung der App. Rechte an geistigem Eigentum werden nicht übertragen.
+Software, Benutzeroberflächen, visuelle Inhalte, Briefpapier, Briefmarken, Dekorationen, Figuren, Fahrzeuge, Marken sowie von der App bereitgestellte Texte und Materialien (ausgenommen Nutzerinhalte) gehören DetourPost oder den jeweiligen Lizenzgebern. Diese Bedingungen gewähren Ihnen vorbehaltlich des anwendbaren Rechts eine begrenzte, persönliche, nicht ausschließliche und nicht übertragbare Erlaubnis zur Nutzung der App. Rechte an geistigem Eigentum werden nicht übertragen.
 
 Durch das Versenden eines Briefes überträgt dessen Verfasser keine Rechte an seinem Inhalt; der Empfang ändert nichts an der Urheberschaft. Sie dürfen erhaltene Inhalte im Rahmen der Rechte ihres Verfassers und des anwendbaren Rechts nutzen. Diese Bedingungen räumen uns keine weitergehenden Rechte an Ihren Inhalten ein als die in Abschnitt 4 beschriebene begrenzte Erlaubnis.
 
-„Detour Post“ und die zugehörigen Logos sind Marken von Yong Wang. Apple, App Store und MapKit sind Marken von Apple Inc. Die Kartenbasis und die Online-Ortssuche nutzen Apple-Dienste. Die App verwendet außerdem einen integrierten Stadtkatalog für die Suche, eine begrenzte Offline-Ersatzsuche und Kartenbeschriftungen. Einzelheiten stehen in der Datenschutzerklärung.
+„Detour Post“ und die zugehörigen Logos sind Marken von DetourPost. Apple, App Store und MapKit sind Marken von Apple Inc. Die Kartenbasis und die Online-Ortssuche nutzen Apple-Dienste. Die App verwendet außerdem einen integrierten Stadtkatalog für die Suche, eine begrenzte Offline-Ersatzsuche und Kartenbeschriftungen. Einzelheiten stehen in der Datenschutzerklärung.
 
 ## 12. Anwendbares Recht und Streitbeilegung
 
 Diese Bedingungen bestimmen weder ein ausschließlich anwendbares Recht noch ein ausschließlich zuständiges Gericht. Sie beschränken keine zwingenden Verbraucherschutzrechte, die für Sie gelten. Streitigkeiten können nach dem anwendbaren Recht vor einem zuständigen Gericht oder einer anderen zuständigen Stelle geltend gemacht werden.
 
-Bei Streitigkeiten können Sie Yong Wang unter detourpost@aivolo.studio kontaktieren. Wenn er von Ihrer Nachricht Kenntnis erhält, wird er sich angemessen bemühen, sie zu prüfen und gegebenenfalls zu antworten. Eine bestimmte Antwortfrist wird nicht zugesagt.
+Bei Streitigkeiten können Sie DetourPost unter detourpost@aivolo.studio kontaktieren. Wenn DetourPost von Ihrer Nachricht Kenntnis erhält, wird es sich angemessen bemühen, sie zu prüfen und gegebenenfalls zu antworten. Eine bestimmte Antwortfrist wird nicht zugesagt.
 
 ## 13. Änderungen dieser Bedingungen
 
@@ -144,7 +144,7 @@ Wir können diese Bedingungen aktualisieren. Der aktuelle Text und das Aktualisi
 
 ## 14. Kontaktieren Sie uns
 
-- **Betreiber:** Yong Wang, Privatperson
+- **Betreiber:** DetourPost
 - **E-Mail:** detourpost@aivolo.studio
 
-Bei Fragen oder Beschwerden können Sie Yong Wang kontaktieren. Eine bestimmte Antwortfrist wird nicht zugesagt. Fragen zu personenbezogenen Daten werden in der [Datenschutzerklärung](privacy-de.html) erläutert. Sicherheitsprobleme können Sie über die Meldefunktion in der App melden.
+Bei Fragen oder Beschwerden können Sie DetourPost kontaktieren. Eine bestimmte Antwortfrist wird nicht zugesagt. Fragen zu personenbezogenen Daten werden in der [Datenschutzerklärung](privacy-de.html) erläutert. Sicherheitsprobleme können Sie über die Meldefunktion in der App melden.

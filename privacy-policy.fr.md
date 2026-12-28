@@ -6,7 +6,7 @@
 
 ## 1. Présentation
 
-Detour Post est exploité par Yong Wang, une personne physique. Dans la présente politique, « nous » désigne Yong Wang, qui détermine les modalités de traitement de vos données personnelles.
+Detour Post est exploité par DetourPost. Dans la présente politique, « nous » désigne DetourPost, qui détermine les modalités de traitement de vos données personnelles.
 
 Cette politique de confidentialité explique quelles informations nous collectons, pourquoi nous les traitons, comment elles sont traitées et stockées, les périodes de conservation et comment vous pouvez exercer vos droits en matière de confidentialité.
 
@@ -158,7 +158,7 @@ Nous traiterons les demandes conformément au droit applicable. Le délai dépen
 
 L’App s’adresse aux personnes âgées d’au moins 17 ans. Lors de l’inscription, l’App vérifie sur votre appareil, à partir du mois et de l’année de naissance que vous indiquez, si vous avez au moins 17 ans. Le mois et l’année de naissance restent dans les données de l’App sur votre appareil et ne sont ni transmis à nos serveurs ni enregistrés sur ceux-ci.
 
-Si vous pensez qu’une personne de moins de 17 ans s’est peut-être inscrite, écrivez à detourpost@aivolo.studio. Si Yong Wang prend connaissance de la situation, il fera des efforts raisonnables pour l’examiner et prendre les mesures exigées par le droit applicable. Aucun délai fixe d’examen ou de réponse n’est promis. Les parents ou tuteurs peuvent également écrire à cette adresse.
+Si vous pensez qu’une personne de moins de 17 ans s’est peut-être inscrite, écrivez à detourpost@aivolo.studio. Si DetourPost prend connaissance de la situation, il fera des efforts raisonnables pour l’examiner et prendre les mesures exigées par le droit applicable. Aucun délai fixe d’examen ou de réponse n’est promis. Les parents ou tuteurs peuvent également écrire à cette adresse.
 
 ## 11. Mesures de sécurité
 
@@ -178,8 +178,8 @@ Nous pouvons mettre à jour cette Politique. Le texte actuel et la date de mise 
 
 ## 13. Contactez-nous et plaintes
 
-- **Opérateur :** Yong Wang
+- **Opérateur :** DetourPost
 
 - **Email :** detourpost@aivolo.studio
 
-Pour toute question ou réclamation, écrivez à detourpost@aivolo.studio. Si Yong Wang prend connaissance de votre message, il fera des efforts raisonnables pour l’examiner et répondre le cas échéant. Aucun délai précis n’est promis. Vous pouvez également déposer une réclamation auprès d’une autorité de contrôle compétente pour votre situation.
+Pour toute question ou réclamation, écrivez à detourpost@aivolo.studio. Si DetourPost prend connaissance de votre message, il fera des efforts raisonnables pour l’examiner et répondre le cas échéant. Aucun délai précis n’est promis. Vous pouvez également déposer une réclamation auprès d’une autorité de contrôle compétente pour votre situation.

@@ -6,9 +6,9 @@
 
 ## 1. Scope of These Terms
 
-Detour Post is operated by Yong Wang, an individual. In these Terms, “we” means Yong Wang. Use of the App is subject to these Terms. The [Privacy Policy](privacy-en.html) explains how personal information is handled.
+Detour Post is operated by DetourPost. In these Terms, “we” means DetourPost. Use of the App is subject to these Terms. The [Privacy Policy](privacy-en.html) explains how personal information is handled.
 
-The App is distributed through the Apple App Store. Apple's Standard End User License Agreement may also apply to your use of the App; its scope is set out in that agreement. These Terms describe the delivery service, accounts, virtual items, and memberships provided by Yong Wang. Each document has the effect given to it by its terms and applicable law.
+The App is distributed through the Apple App Store. Apple's Standard End User License Agreement may also apply to your use of the App; its scope is set out in that agreement. These Terms describe the delivery service, accounts, virtual items, and memberships provided by DetourPost. Each document has the effect given to it by its terms and applicable law.
 
 If you do not agree to any part of these Terms, please do not use the App.
 
@@ -36,7 +36,7 @@ An account is strictly for personal use by the registered individual. Account se
 
 ## 4. Your Content Belongs to You
 
-You retain the rights you hold in the text and photos you create or upload in the App. We do not claim ownership of your letters. To provide the features you choose, you give Yong Wang permission to process your content only as needed for encrypted storage, transmission and delivery, a backup you choose to enable, and the App's necessary service functions. This permission does not allow public display, advertising, promotion, AI model training, or unrelated use.
+You retain the rights you hold in the text and photos you create or upload in the App. We do not claim ownership of your letters. To provide the features you choose, you give DetourPost permission to process your content only as needed for encrypted storage, transmission and delivery, a backup you choose to enable, and the App's necessary service functions. This permission does not allow public display, advertising, promotion, AI model training, or unrelated use.
 
 Letter contents and attached photos are end-to-end encrypted on your device before transmission. Only you and your designated recipient hold the decryption keys. Our servers store only ciphertext. Operators, customer support staff, and automated algorithms have no decryption channel, with zero exceptions. For technical details, please refer to our [Privacy Policy](privacy-en.html).
 
@@ -122,17 +122,17 @@ Network, device, storage, or system issues may affect service availability or es
 
 ## 11. Intellectual Property
 
-Software, interfaces, visual assets, stationery, stamps, character designs, trademarks, and the App’s own text and materials, excluding user content, are owned by Yong Wang or the relevant licensors. These Terms grant you a limited, personal, non-exclusive, non-transferable permission to use the App, subject to applicable law. They do not transfer ownership of any intellectual property.
+Software, interfaces, visual assets, stationery, stamps, character designs, trademarks, and the App’s own text and materials, excluding user content, are owned by DetourPost or the relevant licensors. These Terms grant you a limited, personal, non-exclusive, non-transferable permission to use the App, subject to applicable law. They do not transfer ownership of any intellectual property.
 
 The App does not transfer ownership of a letter from its author to its recipient. You may use content you receive as allowed by the rights held by its author and by applicable law. Nothing in these Terms grants us a broader right to use your content than the limited permission described in Section 4.
 
-“Detour Post” and associated logos are trademarks of Yong Wang. Apple, App Store, and MapKit are trademarks of Apple Inc. The map basemap and online place search use Apple services. The App also uses a built-in city catalog for search, fallback, and map labels; see the Privacy Policy for details.
+“Detour Post” and associated logos are trademarks of DetourPost. Apple, App Store, and MapKit are trademarks of Apple Inc. The map basemap and online place search use Apple services. The App also uses a built-in city catalog for search, fallback, and map labels; see the Privacy Policy for details.
 
 ## 12. Governing Law and Dispute Resolution
 
 These Terms do not select an exclusive governing law or court. Nothing in these Terms limits mandatory consumer protection rights that apply to you. Any dispute may be brought before a court or other body with jurisdiction under applicable law.
 
-You may contact Yong Wang about a dispute at detourpost@aivolo.studio. If he becomes aware of your message, he will make reasonable efforts to review it and respond where appropriate. No specific response time is promised.
+You may contact DetourPost about a dispute at detourpost@aivolo.studio. If DetourPost becomes aware of your message, it will make reasonable efforts to review it and respond where appropriate. No specific response time is promised.
 
 ## 13. Changes to These Terms
 
@@ -140,7 +140,7 @@ We may update these Terms from time to time. The current text and update date wi
 
 ## 14. Contact Us
 
-- **Operator:** Yong Wang, an individual
+- **Operator:** DetourPost
 
 - **Contact Email:** detourpost@aivolo.studio
 
