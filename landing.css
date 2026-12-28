@@ -761,6 +761,7 @@ button:focus-visible {
   flex-direction: column;
   gap: 2px;
   padding: 6px 0;
+  overflow: hidden;
 }
 
 .footer-locale-name {
@@ -772,13 +773,25 @@ button:focus-visible {
 .footer-locale-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 8px;
+  gap: 4px 0;
+  margin-left: -14px;
   font-size: 0.77rem;
   color: var(--ink-subtle);
 }
 
 .footer-locale-links a {
+  position: relative;
+  margin-left: 14px;
   text-decoration: none;
+}
+
+.footer-locale-links a::before {
+  content: "·";
+  position: absolute;
+  left: -8.5px;
+  top: 0;
+  color: var(--ink-subtle);
+  pointer-events: none;
 }
 
 .footer-locale-links a:hover {
